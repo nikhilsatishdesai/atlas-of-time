@@ -2,6 +2,8 @@
 
 **Five thousand years. One living world.**
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnikhilsatishdesai%2Fatlas-of-time)
+
 A cinematic, browser-based 3D historical globe spanning 3400 BCE to 2026 CE. One
 Earth suspended in a dark void, wrapped in a chronological instrument. Scrub the
 ring and the world changes: cities kindle and fade, empires bloom and recede,
@@ -76,24 +78,27 @@ The build is a static bundle — any static host will do.
 
 ### Vercel
 
+**From the dashboard (recommended).** Go to [vercel.com/new](https://vercel.com/new),
+import `nikhilsatishdesai/atlas-of-time`, and press Deploy. Vercel reads
+`vercel.json`, detects Vite, and every later push to `main` redeploys
+automatically. No environment variables are required.
+
+**From the CLI.**
+
 ```bash
-npm i -g vercel
-vercel
+npx vercel login && npx vercel --prod
 ```
 
-When prompted, accept the detected framework (**Vite**) or set it manually:
+Either way the settings are:
 
+- Framework preset: **Vite**
 - Build command: `npm run build`
 - Output directory: `dist`
 - Install command: `npm install`
 
-Then promote it:
-
-```bash
-vercel --prod
-```
-
-No environment variables are required.
+`npm run build` runs `prepare:data` first, which copies the country topology out
+of `node_modules/world-atlas` into `public/data`. That directory is generated
+rather than committed, so a clean checkout builds correctly on any host.
 
 ### Netlify
 
