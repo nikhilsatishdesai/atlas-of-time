@@ -1,0 +1,46 @@
+[
+  {
+    "path": "00_READ_ME_FIRST.md",
+    "bytes": 1570
+  },
+  {
+    "path": "01_PROJECT_BIBLE.md",
+    "bytes": 6129
+  },
+  {
+    "path": "02_VISUAL_AND_INTERACTION_SPEC.md",
+    "bytes": 6156
+  },
+  {
+    "path": "03_HISTORICAL_CONTENT_PLAN.md",
+    "bytes": 7026
+  },
+  {
+    "path": "04_DATA_MODEL_AND_CONTENT_RULES.md",
+    "bytes": 4395
+  },
+  {
+    "path": "05_TECHNICAL_ARCHITECTURE.md",
+    "bytes": 5454
+  },
+  {
+    "path": "06_IMPLEMENTATION_SEQUENCE.md",
+    "bytes": 2238
+  },
+  {
+    "path": "07_QA_ACCEPTANCE_CHECKLIST.md",
+    "bytes": 3064
+  },
+  {
+    "path": "08_MASTER_PROMPT_FOR_CLAUDE_CODE_OPUS_5.md",
+    "bytes": 7103
+  },
+  {
+    "path": "data/README.md",
+    "bytes": 244
+  },
+  {
+    "path": "data/atlas_seed.json",
+    "bytes": 81319
+  }
+]

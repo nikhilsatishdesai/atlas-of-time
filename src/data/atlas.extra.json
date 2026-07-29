@@ -1,0 +1,858 @@
+{
+  "_note": "Curated extension to atlas_seed.json. Adds approximate territory overlays, a denser global city set, idea-diffusion fields and additional routes. All territorial shapes are stylised interpretations built from modern country outlines or soft influence fields, never reconstructions of historical borders.",
+  "chapterMeta": {
+    "birth-of-cities": { "mode": "humanity" },
+    "states-writing-monuments": { "mode": "civilisations" },
+    "classical-worlds": { "mode": "civilisations" },
+    "philosophies-faiths": { "mode": "ideas" },
+    "roads-of-exchange": { "mode": "trade" },
+    "indian-ocean-islamic-golden-age": { "mode": "trade" },
+    "mongol-century": { "mode": "conflict" },
+    "oceans-connected": { "mode": "trade" },
+    "empires-of-extraction": { "mode": "humanity" },
+    "machines-industry-mass-society": { "mode": "humanity" },
+    "world-wars-revolution-decolonisation": { "mode": "conflict" },
+    "networked-planet": { "mode": "trade" }
+  },
+
+  "entityOverlays": {
+    "mesopotamian-city-states": {
+      "accuracyLabel": "Approximate area of influence",
+      "influenceFields": [
+        { "lat": 31.3, "lon": 45.6, "radiusKm": 260, "strength": 1 },
+        { "lat": 32.5, "lon": 44.4, "radiusKm": 240, "strength": 0.95 },
+        { "lat": 33.35, "lon": 44.4, "radiusKm": 220, "strength": 0.7 },
+        { "lat": 35.46, "lon": 43.15, "radiusKm": 240, "strength": 0.6, "fromYear": -2400 },
+        { "lat": 36.35, "lon": 43.15, "radiusKm": 230, "strength": 0.5, "fromYear": -2300 }
+      ]
+    },
+    "ancient-egypt": {
+      "accuracyLabel": "Approximate area of influence",
+      "influenceFields": [
+        { "lat": 30.8, "lon": 31.1, "radiusKm": 230, "strength": 1 },
+        { "lat": 29.85, "lon": 31.25, "radiusKm": 220, "strength": 1 },
+        { "lat": 27.18, "lon": 31.18, "radiusKm": 200, "strength": 0.85 },
+        { "lat": 25.69, "lon": 32.64, "radiusKm": 220, "strength": 0.95 },
+        { "lat": 23.0, "lon": 32.87, "radiusKm": 200, "strength": 0.7, "fromYear": -2000 },
+        { "lat": 20.5, "lon": 30.5, "radiusKm": 220, "strength": 0.55, "fromYear": -1550 },
+        { "lat": 32.5, "lon": 35.3, "radiusKm": 240, "strength": 0.45, "fromYear": -1450 }
+      ]
+    },
+    "indus-valley": {
+      "accuracyLabel": "Approximate area of influence",
+      "influenceFields": [
+        { "lat": 27.32, "lon": 68.14, "radiusKm": 300, "strength": 1 },
+        { "lat": 29.55, "lon": 71.05, "radiusKm": 280, "strength": 0.9 },
+        { "lat": 29.86, "lon": 76.28, "radiusKm": 260, "strength": 0.8 },
+        { "lat": 23.25, "lon": 70.2, "radiusKm": 260, "strength": 0.75 },
+        { "lat": 25.4, "lon": 65.0, "radiusKm": 240, "strength": 0.5 },
+        { "lat": 34.2, "lon": 71.5, "radiusKm": 220, "strength": 0.45 }
+      ]
+    },
+    "shang-zhou-china": {
+      "accuracyLabel": "Approximate area of influence",
+      "influenceFields": [
+        { "lat": 36.1, "lon": 114.35, "radiusKm": 340, "strength": 1 },
+        { "lat": 34.62, "lon": 112.45, "radiusKm": 330, "strength": 0.95 },
+        { "lat": 34.27, "lon": 108.95, "radiusKm": 320, "strength": 0.85, "fromYear": -1100 },
+        { "lat": 36.65, "lon": 117.02, "radiusKm": 300, "strength": 0.7, "fromYear": -900 },
+        { "lat": 30.6, "lon": 114.3, "radiusKm": 320, "strength": 0.6, "fromYear": -700 },
+        { "lat": 30.66, "lon": 104.07, "radiusKm": 280, "strength": 0.45, "fromYear": -600 }
+      ]
+    },
+    "achaemenid-persia": {
+      "accuracyLabel": "Approximate territorial extent"
+    },
+    "hellenistic-world": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        {
+          "year": -450,
+          "countryCodes": ["GRC", "CYP"],
+          "opacity": 0.55,
+          "note": "City-state networks rather than a single state"
+        },
+        {
+          "year": -323,
+          "countryCodes": [
+            "GRC", "MKD", "ALB", "BGR", "TUR", "CYP", "SYR", "LBN", "ISR", "PSE", "JOR",
+            "IRQ", "IRN", "KWT", "EGY", "ARM", "AZE", "GEO", "TKM", "UZB", "TJK", "AFG", "PAK"
+          ],
+          "note": "Maximum extent of Alexander's campaigns, held only briefly"
+        },
+        {
+          "year": -200,
+          "countryCodes": ["GRC", "MKD", "TUR", "SYR", "LBN", "ISR", "PSE", "JOR", "IRQ", "IRN", "CYP", "EGY", "AFG"],
+          "note": "Successor kingdoms"
+        },
+        { "year": -60, "countryCodes": ["EGY", "GRC", "CYP"], "opacity": 0.5 }
+      ]
+    },
+    "mauryan-empire": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": -320, "countryCodes": ["IND", "BGD", "NPL"], "opacity": 0.6 },
+        { "year": -250, "countryCodes": ["IND", "PAK", "BGD", "NPL", "AFG"] },
+        { "year": -190, "countryCodes": ["IND", "BGD", "NPL"], "opacity": 0.5 }
+      ]
+    },
+    "roman-world": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": -270, "countryCodes": ["ITA"], "opacity": 0.6 },
+        {
+          "year": -100,
+          "countryCodes": ["ITA", "ESP", "PRT", "GRC", "MKD", "TUR", "TUN", "HRV", "SVN", "ALB", "FRA"],
+          "opacity": 0.75
+        },
+        {
+          "year": 117,
+          "countryCodes": [
+            "ITA", "ESP", "PRT", "FRA", "GBR", "BEL", "NLD", "CHE", "AUT", "SVN", "HRV", "BIH",
+            "SRB", "MNE", "XKX", "ALB", "MKD", "GRC", "BGR", "ROU", "TUR", "SYR", "LBN", "ISR",
+            "PSE", "JOR", "EGY", "LBY", "TUN", "DZA", "MAR", "CYP", "MLT", "ARM", "IRQ"
+          ]
+        },
+        {
+          "year": 400,
+          "countryCodes": [
+            "ITA", "ESP", "PRT", "FRA", "GBR", "BEL", "NLD", "CHE", "AUT", "SVN", "HRV", "BIH",
+            "SRB", "MNE", "XKX", "ALB", "MKD", "GRC", "BGR", "ROU", "TUR", "SYR", "LBN", "ISR",
+            "PSE", "JOR", "EGY", "LBY", "TUN", "DZA", "MAR", "CYP", "MLT"
+          ],
+          "opacity": 0.8
+        }
+      ]
+    },
+    "han-china": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": -200, "countryCodes": ["CHN"], "opacity": 0.7 },
+        { "year": 100, "countryCodes": ["CHN", "MNG", "VNM", "PRK", "KOR"] },
+        { "year": 200, "countryCodes": ["CHN", "VNM", "PRK"], "opacity": 0.6 }
+      ]
+    },
+    "gupta-south-asia": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 330, "countryCodes": ["IND", "BGD"], "opacity": 0.6 },
+        { "year": 420, "countryCodes": ["IND", "BGD", "PAK", "NPL"] },
+        { "year": 530, "countryCodes": ["IND", "BGD"], "opacity": 0.5 }
+      ]
+    },
+    "byzantine-empire": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        {
+          "year": 400,
+          "countryCodes": ["TUR", "GRC", "BGR", "MKD", "ALB", "SRB", "XKX", "CYP", "SYR", "LBN", "ISR", "PSE", "JOR", "EGY", "LBY"]
+        },
+        {
+          "year": 560,
+          "countryCodes": [
+            "TUR", "GRC", "BGR", "MKD", "ALB", "SRB", "MNE", "XKX", "BIH", "HRV", "SVN", "ITA",
+            "CYP", "MLT", "SYR", "LBN", "ISR", "PSE", "JOR", "EGY", "LBY", "TUN", "DZA"
+          ],
+          "note": "Justinian's reconquests, briefly held"
+        },
+        { "year": 800, "countryCodes": ["TUR", "GRC", "ITA", "CYP"], "opacity": 0.7 },
+        { "year": 1025, "countryCodes": ["TUR", "GRC", "BGR", "MKD", "ALB", "SRB", "XKX", "CYP", "ITA"], "opacity": 0.85 },
+        { "year": 1350, "countryCodes": ["GRC", "TUR"], "opacity": 0.45 }
+      ]
+    },
+    "islamic-caliphates": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 640, "countryCodes": ["SAU", "YEM", "OMN", "ARE", "QAT", "BHR", "KWT", "IRQ", "SYR", "JOR", "ISR", "PSE", "LBN", "EGY"] },
+        {
+          "year": 750,
+          "countryCodes": [
+            "SAU", "YEM", "OMN", "ARE", "QAT", "BHR", "KWT", "IRQ", "IRN", "SYR", "LBN", "ISR",
+            "PSE", "JOR", "EGY", "LBY", "TUN", "DZA", "MAR", "ESH", "ESP", "PRT", "AFG", "TKM",
+            "UZB", "TJK", "PAK", "ARM", "AZE", "GEO", "TUR"
+          ],
+          "note": "Umayyad maximum extent"
+        },
+        {
+          "year": 900,
+          "countryCodes": ["IRQ", "IRN", "SYR", "LBN", "ISR", "PSE", "JOR", "SAU", "YEM", "OMN", "ARE", "KWT", "BHR", "QAT", "EGY", "AFG", "TKM", "UZB", "TJK", "ARM", "AZE", "LBY", "TUN", "DZA", "MAR", "ESP"],
+          "note": "Politically fragmented but culturally connected"
+        },
+        { "year": 1200, "countryCodes": ["IRQ", "IRN", "SYR", "SAU", "EGY", "YEM", "AFG", "TKM", "UZB", "MAR", "DZA", "TUN", "LBY", "ESP"], "opacity": 0.7 }
+      ]
+    },
+    "chola-networks": {
+      "accuracyLabel": "Approximate area of influence",
+      "countryCodeMasks": [
+        { "year": 1030, "countryCodes": ["IND", "LKA", "MDV"], "note": "Core territory; maritime reach extended far beyond it" }
+      ],
+      "influenceFields": [
+        { "lat": 10.79, "lon": 79.14, "radiusKm": 500, "strength": 1 },
+        { "lat": 6.93, "lon": 79.86, "radiusKm": 400, "strength": 0.7 },
+        { "lat": 5.42, "lon": 100.33, "radiusKm": 450, "strength": 0.5, "fromYear": 1025 },
+        { "lat": -2.99, "lon": 104.76, "radiusKm": 500, "strength": 0.45, "fromYear": 1025 },
+        { "lat": 3.14, "lon": 101.69, "radiusKm": 400, "strength": 0.4, "fromYear": 1025 }
+      ]
+    },
+    "mali-empire": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1250, "countryCodes": ["MLI", "GIN", "SEN"], "opacity": 0.6 },
+        { "year": 1325, "countryCodes": ["MLI", "SEN", "GMB", "GIN", "GNB", "MRT", "BFA", "NER"] },
+        { "year": 1500, "countryCodes": ["MLI", "GIN", "SEN", "GMB"], "opacity": 0.55 }
+      ]
+    },
+    "mongol-empire": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1206, "countryCodes": ["MNG"], "opacity": 0.75 },
+        {
+          "year": 1230,
+          "countryCodes": ["MNG", "CHN", "KAZ", "KGZ", "UZB", "TKM", "TJK", "AFG"],
+          "opacity": 0.85
+        },
+        {
+          "year": 1279,
+          "countryCodes": [
+            "MNG", "CHN", "PRK", "KAZ", "KGZ", "UZB", "TKM", "TJK", "AFG", "IRN", "IRQ", "SYR",
+            "TUR", "ARM", "AZE", "GEO", "UKR", "BLR", "MDA", "PAK"
+          ],
+          "note": "Modern Russia is deliberately left unfilled: Golden Horde authority covered its western steppe, not Siberia"
+        },
+        { "year": 1360, "countryCodes": ["MNG", "CHN", "KAZ", "UZB", "IRN", "AFG", "UKR"], "opacity": 0.6 }
+      ]
+    },
+    "ming-china": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1400, "countryCodes": ["CHN"] },
+        { "year": 1600, "countryCodes": ["CHN"], "opacity": 0.85 }
+      ]
+    },
+    "ottoman-empire": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1400, "countryCodes": ["TUR", "GRC", "BGR", "MKD", "ALB", "XKX", "SRB"], "opacity": 0.7 },
+        {
+          "year": 1500,
+          "countryCodes": ["TUR", "GRC", "BGR", "MKD", "ALB", "XKX", "SRB", "BIH", "MNE", "ROU", "MDA"]
+        },
+        {
+          "year": 1683,
+          "countryCodes": [
+            "TUR", "GRC", "BGR", "MKD", "ALB", "XKX", "SRB", "MNE", "BIH", "HRV", "HUN", "ROU",
+            "MDA", "CYP", "SYR", "LBN", "ISR", "PSE", "JOR", "IRQ", "SAU", "KWT", "EGY", "LBY",
+            "TUN", "DZA", "ARM", "GEO", "YEM"
+          ],
+          "note": "Greatest extent; control over desert and mountain interiors was often nominal"
+        },
+        {
+          "year": 1900,
+          "countryCodes": ["TUR", "SYR", "LBN", "ISR", "PSE", "JOR", "IRQ", "SAU", "LBY", "ALB", "MKD", "XKX", "GRC"],
+          "opacity": 0.8
+        }
+      ]
+    },
+    "safavid-iran": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1510, "countryCodes": ["IRN", "AZE", "ARM"], "opacity": 0.8 },
+        { "year": 1600, "countryCodes": ["IRN", "AZE", "ARM", "GEO", "AFG", "TKM", "IRQ"] },
+        { "year": 1720, "countryCodes": ["IRN", "AZE", "AFG"], "opacity": 0.6 }
+      ]
+    },
+    "mughal-empire": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1550, "countryCodes": ["PAK", "IND"], "opacity": 0.6 },
+        { "year": 1605, "countryCodes": ["PAK", "IND", "BGD", "AFG"], "opacity": 0.85 },
+        { "year": 1700, "countryCodes": ["PAK", "IND", "BGD", "AFG", "NPL"] },
+        { "year": 1800, "countryCodes": ["IND"], "opacity": 0.35, "note": "Sovereignty by then largely nominal" }
+      ]
+    },
+    "iberian-maritime-empires": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1500, "countryCodes": ["ESP", "PRT", "CPV", "STP", "MAR"], "opacity": 0.7 },
+        {
+          "year": 1600,
+          "countryCodes": [
+            "ESP", "PRT", "MEX", "GTM", "HND", "SLV", "NIC", "CRI", "PAN", "COL", "VEN", "ECU",
+            "PER", "BOL", "CHL", "ARG", "PRY", "URY", "BRA", "CUB", "DOM", "PRI", "JAM", "PHL",
+            "AGO", "MOZ", "GNB", "CPV", "STP", "TLS"
+          ],
+          "note": "Claimed extents far exceeded effective control, especially inland"
+        },
+        {
+          "year": 1780,
+          "countryCodes": [
+            "ESP", "PRT", "MEX", "GTM", "HND", "SLV", "NIC", "CRI", "PAN", "COL", "VEN", "ECU",
+            "PER", "BOL", "CHL", "ARG", "PRY", "URY", "BRA", "CUB", "DOM", "PRI", "PHL", "AGO",
+            "MOZ", "GNB", "CPV", "STP", "TLS", "USA"
+          ],
+          "opacity": 0.85
+        },
+        { "year": 1830, "countryCodes": ["ESP", "PRT", "CUB", "PRI", "PHL", "AGO", "MOZ", "GNB", "CPV", "STP", "TLS"], "opacity": 0.6 }
+      ]
+    },
+    "atlantic-system": {
+      "accuracyLabel": "Stylised route reconstruction",
+      "influenceFields": [
+        { "lat": 6.5, "lon": 2.6, "radiusKm": 700, "strength": 1 },
+        { "lat": 5.55, "lon": -0.2, "radiusKm": 650, "strength": 1 },
+        { "lat": 8.48, "lon": -13.23, "radiusKm": 600, "strength": 0.9 },
+        { "lat": -8.83, "lon": 13.24, "radiusKm": 700, "strength": 0.95 },
+        { "lat": -12.97, "lon": -38.5, "radiusKm": 750, "strength": 1 },
+        { "lat": 18.47, "lon": -69.9, "radiusKm": 600, "strength": 0.9 },
+        { "lat": 18.54, "lon": -72.34, "radiusKm": 450, "strength": 1 },
+        { "lat": 32.08, "lon": -81.09, "radiusKm": 700, "strength": 0.85 },
+        { "lat": 51.45, "lon": -2.59, "radiusKm": 450, "strength": 0.8 },
+        { "lat": 44.84, "lon": -0.58, "radiusKm": 400, "strength": 0.7 },
+        { "lat": 38.72, "lon": -9.14, "radiusKm": 400, "strength": 0.7 }
+      ]
+    },
+    "british-empire": {
+      "accuracyLabel": "Approximate territorial extent",
+      "countryCodeMasks": [
+        { "year": 1650, "countryCodes": ["GBR", "IRL", "BRB", "BHS"], "opacity": 0.6 },
+        {
+          "year": 1780,
+          "countryCodes": ["GBR", "IRL", "CAN", "IND", "BGD", "JAM", "BRB", "BHS", "TTO", "GUY", "BLZ"],
+          "opacity": 0.8
+        },
+        {
+          "year": 1860,
+          "countryCodes": [
+            "GBR", "IRL", "CAN", "AUS", "NZL", "IND", "PAK", "BGD", "LKA", "MMR", "MYS", "SGP",
+            "ZAF", "JAM", "BRB", "BHS", "TTO", "GUY", "BLZ", "MLT", "CYP", "HKG"
+          ],
+          "opacity": 0.9
+        },
+        {
+          "year": 1920,
+          "countryCodes": [
+            "GBR", "IRL", "CAN", "AUS", "NZL", "IND", "PAK", "BGD", "LKA", "MMR", "MYS", "SGP",
+            "BRN", "ZAF", "ZWE", "ZMB", "MWI", "BWA", "LSO", "SWZ", "NAM", "KEN", "UGA", "TZA",
+            "NGA", "GHA", "SLE", "GMB", "EGY", "SDN", "SSD", "SOM", "IRQ", "JOR", "ISR", "PSE",
+            "CYP", "MLT", "GUY", "BLZ", "JAM", "TTO", "BRB", "BHS", "FJI", "PNG", "YEM", "HKG"
+          ],
+          "note": "Greatest extent, including mandates and protectorates"
+        },
+        {
+          "year": 1965,
+          "countryCodes": ["GBR", "HKG", "ZWE", "BWA", "SWZ", "LSO", "FJI", "BHS", "BLZ", "PNG"],
+          "opacity": 0.5
+        }
+      ]
+    },
+    "industrialising-powers": {
+      "accuracyLabel": "Selected example, not exhaustive",
+      "countryCodeMasks": [
+        { "year": 1800, "countryCodes": ["GBR", "BEL"], "opacity": 0.7 },
+        { "year": 1860, "countryCodes": ["GBR", "BEL", "FRA", "DEU", "USA", "CHE", "NLD"], "opacity": 0.8 },
+        {
+          "year": 1910,
+          "countryCodes": ["GBR", "BEL", "FRA", "DEU", "USA", "CHE", "NLD", "ITA", "AUT", "CZE", "SWE", "RUS", "JPN", "CAN", "POL"]
+        },
+        {
+          "year": 1944,
+          "countryCodes": ["GBR", "BEL", "FRA", "DEU", "USA", "CHE", "NLD", "ITA", "AUT", "CZE", "SWE", "RUS", "JPN", "CAN", "POL", "IND", "BRA", "AUS", "ZAF", "MEX", "ESP"],
+          "opacity": 0.85
+        }
+      ]
+    },
+    "decolonisation-movements": {
+      "accuracyLabel": "Selected example, not exhaustive",
+      "countryCodeMasks": [
+        { "year": 1790, "countryCodes": ["USA", "HTI"], "opacity": 0.7 },
+        {
+          "year": 1825,
+          "countryCodes": ["USA", "HTI", "MEX", "COL", "VEN", "ECU", "PER", "BOL", "CHL", "ARG", "PRY", "URY", "BRA", "GTM", "HND", "SLV", "NIC", "CRI"],
+          "opacity": 0.8
+        },
+        {
+          "year": 1950,
+          "countryCodes": ["IND", "PAK", "BGD", "LKA", "MMR", "IDN", "PHL", "VNM", "LAO", "KHM", "EGY", "JOR", "SYR", "LBN", "IRQ", "ISR", "PSE"],
+          "opacity": 0.85
+        },
+        {
+          "year": 1975,
+          "countryCodes": [
+            "IND", "PAK", "BGD", "LKA", "MMR", "IDN", "PHL", "VNM", "LAO", "KHM", "MYS", "SGP",
+            "GHA", "GIN", "NGA", "SEN", "MLI", "BFA", "NER", "TCD", "CIV", "TGO", "BEN", "CMR",
+            "CAF", "COG", "COD", "GAB", "AGO", "MOZ", "KEN", "UGA", "TZA", "ZMB", "MWI", "SOM",
+            "DZA", "MAR", "TUN", "LBY", "SDN", "MRT", "GNB", "CPV", "STP", "GNQ", "BDI", "RWA",
+            "MDG", "ETH", "ERI", "PNG", "FJI", "JAM", "TTO", "GUY", "BRB", "BHS", "SUR"
+          ]
+        },
+        {
+          "year": 1994,
+          "countryCodes": ["ZAF", "NAM", "ZWE", "BWA", "TLS", "ERI", "SSD"],
+          "opacity": 0.8,
+          "note": "Later transitions, including the end of apartheid"
+        }
+      ]
+    },
+    "contemporary-global-networks": {
+      "accuracyLabel": "Selected example, not exhaustive",
+      "countryCodeMasks": [
+        {
+          "year": 1995,
+          "countryCodes": ["USA", "CAN", "GBR", "FRA", "DEU", "NLD", "BEL", "CHE", "SWE", "NOR", "DNK", "FIN", "ITA", "ESP", "JPN", "KOR", "AUS", "NZL", "SGP", "HKG", "TWN"],
+          "opacity": 0.55
+        },
+        {
+          "year": 2026,
+          "countryCodes": [
+            "USA", "CAN", "MEX", "BRA", "ARG", "CHL", "COL", "PER", "GBR", "IRL", "FRA", "DEU",
+            "NLD", "BEL", "CHE", "AUT", "SWE", "NOR", "DNK", "FIN", "POL", "CZE", "ITA", "ESP",
+            "PRT", "GRC", "TUR", "RUS", "UKR", "ISR", "ARE", "SAU", "QAT", "EGY", "ZAF", "NGA",
+            "KEN", "GHA", "MAR", "ETH", "IND", "PAK", "BGD", "LKA", "CHN", "JPN", "KOR", "TWN",
+            "HKG", "SGP", "MYS", "THA", "VNM", "IDN", "PHL", "AUS", "NZL"
+          ],
+          "opacity": 0.6,
+          "note": "Density of connection, not sovereignty"
+        }
+      ]
+    }
+  },
+
+  "routeOverrides": {
+    "silk-roads": { "arcHeight": 0.1 },
+    "indian-ocean-monsoon": { "arcHeight": 0.16 },
+    "trans-saharan": { "arcHeight": 0.09 },
+    "mongol-eurasian-corridor": { "arcHeight": 0.11 },
+    "zheng-he-routes": { "arcHeight": 0.17 },
+    "columbian-exchange": { "arcHeight": 0.24 },
+    "atlantic-slave-trade": { "arcHeight": 0.2 },
+    "manila-galleon-route": { "arcHeight": 0.27 },
+    "steamship-telegraph-network": { "arcHeight": 0.18 },
+    "global-railways": { "arcHeight": 0.05 },
+    "world-war-one-fronts": { "arcHeight": 0.04 },
+    "world-war-two-fronts": { "arcHeight": 0.09 },
+    "postwar-decolonisation": { "arcHeight": 0.2 },
+    "global-container-shipping": { "arcHeight": 0.13 },
+    "global-aviation": { "arcHeight": 0.36 }
+  },
+
+  "routes": [
+    {
+      "id": "austronesian-pacific",
+      "name": "Austronesian Pacific Voyaging",
+      "startYear": -3000,
+      "endYear": 1300,
+      "category": "migration",
+      "arcHeight": 0.22,
+      "points": [
+        { "lat": 23.7, "lon": 121.0 },
+        { "lat": 16.0, "lon": 120.6 },
+        { "lat": -2.0, "lon": 120.2 },
+        { "lat": -5.5, "lon": 145.8 },
+        { "lat": -17.7, "lon": 178.1 },
+        { "lat": -13.8, "lon": -172.1 },
+        { "lat": -17.6, "lon": -149.4 }
+      ],
+      "summary": "Seafarers from Taiwan and island Southeast Asia settled much of the Pacific over several millennia, navigating by stars, swells and birds.",
+      "intensity": 0.7,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "austronesian-indian-ocean",
+      "name": "Austronesian Indian Ocean Crossing",
+      "startYear": -500,
+      "endYear": 1000,
+      "category": "migration",
+      "arcHeight": 0.2,
+      "points": [
+        { "lat": -2.0, "lon": 120.2 },
+        { "lat": -6.2, "lon": 106.8 },
+        { "lat": 0.5, "lon": 101.4 },
+        { "lat": -6.0, "lon": 72.0 },
+        { "lat": -18.9, "lon": 47.5 }
+      ],
+      "summary": "Austronesian voyagers crossed the open Indian Ocean and settled Madagascar, carrying language, crops and outrigger technology.",
+      "intensity": 0.6,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "bantu-expansion",
+      "name": "Bantu-Speaking Migrations",
+      "startYear": -1500,
+      "endYear": 700,
+      "category": "migration",
+      "arcHeight": 0.06,
+      "points": [
+        { "lat": 6.0, "lon": 11.5 },
+        { "lat": 0.4, "lon": 15.0 },
+        { "lat": -4.3, "lon": 15.3 },
+        { "lat": -6.8, "lon": 29.0 },
+        { "lat": -11.7, "lon": 27.5 },
+        { "lat": -17.8, "lon": 31.0 },
+        { "lat": -26.2, "lon": 28.0 }
+      ],
+      "summary": "Gradual movements of Bantu-speaking communities carried farming, ironworking and languages across much of central and southern Africa.",
+      "intensity": 0.65,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "hajj-scholarly-network",
+      "name": "Pilgrimage and Scholarly Travel",
+      "startYear": 700,
+      "endYear": 1600,
+      "category": "ideas",
+      "arcHeight": 0.14,
+      "points": [
+        { "lat": 16.77, "lon": -3.01 },
+        { "lat": 30.04, "lon": 31.24 },
+        { "lat": 21.42, "lon": 39.83 },
+        { "lat": 33.31, "lon": 44.36 },
+        { "lat": 39.77, "lon": 64.42 },
+        { "lat": 28.61, "lon": 77.21 }
+      ],
+      "summary": "Pilgrimage, study and legal scholarship moved people continuously between West Africa, Egypt, Arabia, Iraq, Central Asia and South Asia.",
+      "intensity": 0.75,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "inca-road-system",
+      "name": "Inca Road System",
+      "startYear": 1438,
+      "endYear": 1533,
+      "category": "trade",
+      "arcHeight": 0.05,
+      "points": [
+        { "lat": -0.18, "lon": -78.47 },
+        { "lat": -7.16, "lon": -78.51 },
+        { "lat": -12.05, "lon": -77.04 },
+        { "lat": -13.53, "lon": -71.97 },
+        { "lat": -16.4, "lon": -68.9 },
+        { "lat": -33.45, "lon": -70.67 }
+      ],
+      "summary": "Tens of thousands of kilometres of engineered road, relay runners and storehouses bound the Andes into a single administered system.",
+      "intensity": 0.7,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "transatlantic-migration",
+      "name": "Transatlantic Migration",
+      "startYear": 1840,
+      "endYear": 1930,
+      "category": "migration",
+      "arcHeight": 0.2,
+      "points": [
+        { "lat": 40.85, "lon": 14.27 },
+        { "lat": 53.55, "lon": 9.99 },
+        { "lat": 51.9, "lon": -8.47 },
+        { "lat": 40.71, "lon": -74.01 },
+        { "lat": 41.88, "lon": -87.63 }
+      ],
+      "summary": "Roughly fifty million people left Europe for the Americas, driven by hunger, land pressure, persecution and the promise of wage work.",
+      "intensity": 0.85,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "indentured-labour-system",
+      "name": "Indentured Labour Routes",
+      "startYear": 1834,
+      "endYear": 1920,
+      "category": "migration",
+      "arcHeight": 0.19,
+      "points": [
+        { "lat": 22.57, "lon": 88.36 },
+        { "lat": 13.08, "lon": 80.27 },
+        { "lat": -20.16, "lon": 57.5 },
+        { "lat": -29.86, "lon": 31.02 },
+        { "lat": 6.8, "lon": -58.16 },
+        { "lat": 10.65, "lon": -61.52 }
+      ],
+      "summary": "After abolition, more than a million indentured workers from South Asia and China were shipped to plantations under contracts that were frequently coercive.",
+      "intensity": 0.8,
+      "accuracyLabel": "Stylised route reconstruction"
+    }
+  ],
+
+  "ideas": [
+    {
+      "id": "vedic-traditions",
+      "name": "Vedic and early Hindu traditions",
+      "lat": 29.5,
+      "lon": 76.0,
+      "startYear": -1500,
+      "spreadYears": 1600,
+      "maxRadiusKm": 3400,
+      "color": "#D9944A",
+      "summary": "Ritual, philosophical and legal traditions developed across northern South Asia and spread through settlement, patronage and trade.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "buddhism",
+      "name": "Buddhism",
+      "lat": 24.7,
+      "lon": 84.99,
+      "startYear": -500,
+      "spreadYears": 1100,
+      "maxRadiusKm": 7600,
+      "color": "#E4B45F",
+      "summary": "Monastic networks carried Buddhist teaching along trade routes into Central, East and Southeast Asia, adapting to each society it reached.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "confucian-traditions",
+      "name": "Confucian and Daoist traditions",
+      "lat": 35.6,
+      "lon": 116.99,
+      "startYear": -500,
+      "spreadYears": 1300,
+      "maxRadiusKm": 4200,
+      "color": "#8FC08A",
+      "summary": "Texts on ethics, ritual and administration shaped statecraft and education across China, Korea, Japan and Vietnam.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "judaic-traditions",
+      "name": "Judaic traditions and diaspora",
+      "lat": 31.78,
+      "lon": 35.22,
+      "startYear": -550,
+      "spreadYears": 1800,
+      "maxRadiusKm": 5200,
+      "color": "#94A9CC",
+      "summary": "Dispersed communities sustained scripture, law and commentary across the Mediterranean, West Asia and later Europe.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "christianity",
+      "name": "Christianity",
+      "lat": 31.78,
+      "lon": 35.22,
+      "startYear": 40,
+      "spreadYears": 1500,
+      "maxRadiusKm": 9000,
+      "color": "#CBD8E6",
+      "summary": "Spreading first through cities and trade routes, Christianity later expanded through state adoption, missionary work and colonisation.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "islam",
+      "name": "Islam",
+      "lat": 21.42,
+      "lon": 39.83,
+      "startYear": 622,
+      "spreadYears": 900,
+      "maxRadiusKm": 8200,
+      "color": "#5FBFB0",
+      "summary": "Conquest, commerce, pilgrimage and Sufi networks carried Islam across Afro-Eurasia, with scholarship concentrated in a chain of major cities.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "block-printing",
+      "name": "Printing in East Asia",
+      "lat": 34.27,
+      "lon": 108.95,
+      "startYear": 700,
+      "spreadYears": 800,
+      "maxRadiusKm": 6000,
+      "color": "#C2A87E",
+      "summary": "Woodblock and later movable-type printing multiplied texts in China, Korea and Japan centuries before printing reached Europe.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "european-printing",
+      "name": "European movable-type printing",
+      "lat": 50.0,
+      "lon": 8.27,
+      "startYear": 1450,
+      "spreadYears": 220,
+      "maxRadiusKm": 4200,
+      "color": "#D8C8A4",
+      "summary": "Cheap printed books accelerated religious dispute, vernacular literacy and the circulation of technical knowledge across Europe.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "variolation-and-vaccination",
+      "name": "Inoculation and public health",
+      "lat": 41.01,
+      "lon": 28.97,
+      "startYear": 1700,
+      "spreadYears": 280,
+      "maxRadiusKm": 19000,
+      "color": "#8FC8A8",
+      "summary": "Inoculation practices from Asia and Africa reached Europe, were reworked as vaccination, and eventually underpinned global disease eradication campaigns.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "experimental-science",
+      "name": "Experimental science networks",
+      "lat": 51.51,
+      "lon": -0.13,
+      "startYear": 1620,
+      "spreadYears": 320,
+      "maxRadiusKm": 14000,
+      "color": "#9CC7DE",
+      "summary": "Correspondence, journals and instrument-making built a self-correcting culture of experiment that drew on Greek, Arabic, Indian and Chinese inheritances.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "abolition-movements",
+      "name": "Abolition movements",
+      "lat": 18.54,
+      "lon": -72.34,
+      "startYear": 1791,
+      "spreadYears": 110,
+      "maxRadiusKm": 13000,
+      "color": "#E0C39C",
+      "summary": "Revolt by enslaved people in Saint-Domingue, alongside sustained resistance and campaigning across the Atlantic, forced the legal end of slavery.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "industrial-technology",
+      "name": "Industrial technology",
+      "lat": 53.48,
+      "lon": -2.24,
+      "startYear": 1780,
+      "spreadYears": 190,
+      "maxRadiusKm": 16000,
+      "color": "#E0A45C",
+      "summary": "Steam power, machine tools and factory organisation spread unevenly, reshaping labour, cities and warfare wherever they arrived.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "labour-movements",
+      "name": "Labour and socialist movements",
+      "lat": 50.85,
+      "lon": 4.35,
+      "startYear": 1848,
+      "spreadYears": 120,
+      "maxRadiusKm": 16000,
+      "color": "#C86A5E",
+      "summary": "Unions, parties and revolutionary movements contested industrial working conditions, and in several states seized power outright.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "anti-colonial-thought",
+      "name": "Anti-colonial thought",
+      "lat": 28.61,
+      "lon": 77.21,
+      "startYear": 1885,
+      "spreadYears": 90,
+      "maxRadiusKm": 17000,
+      "color": "#E2B77E",
+      "summary": "Ideas of self-rule circulated between Asia, Africa, the Caribbean and the diaspora, linking movements that had begun independently.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "universal-suffrage",
+      "name": "Universal suffrage",
+      "lat": -41.29,
+      "lon": 174.78,
+      "startYear": 1893,
+      "spreadYears": 110,
+      "maxRadiusKm": 19000,
+      "color": "#B9C9A8",
+      "summary": "Beginning with New Zealand's national women's franchise, campaigns for universal adult suffrage spread across every inhabited continent.",
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "internet-protocols",
+      "name": "The public internet",
+      "lat": 46.23,
+      "lon": 6.05,
+      "startYear": 1991,
+      "spreadYears": 30,
+      "maxRadiusKm": 20000,
+      "color": "#7FD4E0",
+      "summary": "Open protocols and the World Wide Web turned a research network into shared global infrastructure within a single generation.",
+      "accuracyLabel": "Curated historical overview"
+    }
+  ],
+
+  "cities": [
+    { "id": "thebes-egypt", "name": "Thebes", "lat": 25.69, "lon": 32.64, "startYear": -2100, "endYear": 400, "importance": 5, "chapterIds": ["states-writing-monuments", "classical-worlds"] },
+    { "id": "babylon", "name": "Babylon", "lat": 32.54, "lon": 44.42, "startYear": -1900, "endYear": 300, "importance": 5, "chapterIds": ["states-writing-monuments", "classical-worlds"] },
+    { "id": "nineveh", "name": "Nineveh", "lat": 36.36, "lon": 43.15, "startYear": -1800, "endYear": -600, "importance": 4, "chapterIds": ["states-writing-monuments"] },
+    { "id": "anyang", "name": "Anyang", "lat": 36.1, "lon": 114.35, "startYear": -1300, "endYear": -1000, "importance": 4, "chapterIds": ["states-writing-monuments"] },
+    { "id": "knossos", "name": "Knossos", "lat": 35.3, "lon": 25.16, "startYear": -1950, "endYear": -1350, "importance": 3, "chapterIds": ["states-writing-monuments"] },
+    { "id": "caral", "name": "Caral", "lat": -10.89, "lon": -77.52, "startYear": -2600, "endYear": -1800, "importance": 3, "chapterIds": ["birth-of-cities"] },
+    { "id": "harappa", "name": "Harappa", "lat": 30.63, "lon": 72.86, "startYear": -2600, "endYear": -1700, "importance": 4, "chapterIds": ["birth-of-cities"] },
+    { "id": "ur", "name": "Ur", "lat": 30.96, "lon": 46.1, "startYear": -3800, "endYear": -400, "importance": 4, "chapterIds": ["birth-of-cities", "states-writing-monuments"] },
+    { "id": "jerusalem", "name": "Jerusalem", "lat": 31.78, "lon": 35.22, "startYear": -1000, "importance": 4, "chapterIds": ["philosophies-faiths", "indian-ocean-islamic-golden-age"] },
+    { "id": "damascus", "name": "Damascus", "lat": 33.51, "lon": 36.29, "startYear": -1500, "importance": 4, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "carthage", "name": "Carthage", "lat": 36.85, "lon": 10.32, "startYear": -800, "endYear": 700, "importance": 4, "chapterIds": ["classical-worlds"] },
+    { "id": "alexandria", "name": "Alexandria", "lat": 31.2, "lon": 29.92, "startYear": -331, "importance": 5, "chapterIds": ["classical-worlds", "philosophies-faiths", "roads-of-exchange"] },
+    { "id": "luoyang", "name": "Luoyang", "lat": 34.62, "lon": 112.45, "startYear": -1000, "endYear": 1200, "importance": 4, "chapterIds": ["states-writing-monuments", "classical-worlds"] },
+    { "id": "varanasi", "name": "Varanasi", "lat": 25.32, "lon": 82.97, "startYear": -1200, "importance": 4, "chapterIds": ["philosophies-faiths"] },
+    { "id": "aksum", "name": "Aksum", "lat": 14.13, "lon": 38.72, "startYear": -100, "endYear": 950, "importance": 4, "chapterIds": ["roads-of-exchange"] },
+    { "id": "teotihuacan", "name": "Teotihuacan", "lat": 19.69, "lon": -98.84, "startYear": -100, "endYear": 650, "importance": 4, "chapterIds": ["classical-worlds"] },
+    { "id": "tikal", "name": "Tikal", "lat": 17.22, "lon": -89.62, "startYear": -400, "endYear": 900, "importance": 4, "chapterIds": ["classical-worlds"] },
+    { "id": "merv", "name": "Merv", "lat": 37.66, "lon": 62.19, "startYear": -500, "endYear": 1250, "importance": 4, "chapterIds": ["roads-of-exchange", "mongol-century"] },
+    { "id": "bukhara", "name": "Bukhara", "lat": 39.77, "lon": 64.42, "startYear": -400, "importance": 4, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "kashgar", "name": "Kashgar", "lat": 39.47, "lon": 75.99, "startYear": -100, "importance": 3, "chapterIds": ["roads-of-exchange"] },
+    { "id": "guangzhou", "name": "Guangzhou", "lat": 23.13, "lon": 113.26, "startYear": -200, "importance": 5, "chapterIds": ["roads-of-exchange", "networked-planet"], "modernFrom": 1980 },
+    { "id": "kyoto", "name": "Kyoto", "lat": 35.01, "lon": 135.77, "startYear": 794, "importance": 4, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "kaifeng", "name": "Kaifeng", "lat": 34.8, "lon": 114.31, "startYear": 900, "endYear": 1400, "importance": 5, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "hangzhou", "name": "Hangzhou", "lat": 30.27, "lon": 120.15, "startYear": 600, "importance": 4, "chapterIds": ["mongol-century"] },
+    { "id": "cairo", "name": "Cairo", "lat": 30.04, "lon": 31.24, "startYear": 969, "importance": 5, "chapterIds": ["indian-ocean-islamic-golden-age", "networked-planet"], "modernFrom": 1900 },
+    { "id": "cordoba", "name": "Córdoba", "lat": 37.89, "lon": -4.78, "startYear": 750, "endYear": 1500, "importance": 4, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "angkor", "name": "Angkor", "lat": 13.41, "lon": 103.87, "startYear": 802, "endYear": 1450, "importance": 5, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "palembang", "name": "Palembang", "lat": -2.99, "lon": 104.76, "startYear": 670, "endYear": 1400, "importance": 4, "chapterIds": ["roads-of-exchange", "indian-ocean-islamic-golden-age"] },
+    { "id": "venice", "name": "Venice", "lat": 45.44, "lon": 12.32, "startYear": 700, "importance": 4, "chapterIds": ["mongol-century", "oceans-connected"] },
+    { "id": "kyiv", "name": "Kyiv", "lat": 50.45, "lon": 30.52, "startYear": 882, "importance": 4, "chapterIds": ["mongol-century"] },
+    { "id": "great-zimbabwe", "name": "Great Zimbabwe", "lat": -20.27, "lon": 30.93, "startYear": 1100, "endYear": 1550, "importance": 4, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "gao", "name": "Gao", "lat": 16.27, "lon": -0.04, "startYear": 800, "endYear": 1600, "importance": 3, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "benin-city", "name": "Benin City", "lat": 6.34, "lon": 5.62, "startYear": 1180, "importance": 4, "chapterIds": ["oceans-connected", "empires-of-extraction"] },
+    { "id": "cahokia", "name": "Cahokia", "lat": 38.66, "lon": -90.06, "startYear": 900, "endYear": 1350, "importance": 3, "chapterIds": ["indian-ocean-islamic-golden-age"] },
+    { "id": "karakorum", "name": "Karakorum", "lat": 47.2, "lon": 102.83, "startYear": 1220, "endYear": 1400, "importance": 4, "chapterIds": ["mongol-century"] },
+    { "id": "cusco", "name": "Cusco", "lat": -13.53, "lon": -71.97, "startYear": 1200, "importance": 5, "chapterIds": ["oceans-connected"] },
+    { "id": "vijayanagara", "name": "Vijayanagara", "lat": 15.34, "lon": 76.46, "startYear": 1336, "endYear": 1600, "importance": 5, "chapterIds": ["oceans-connected"] },
+    { "id": "malacca", "name": "Malacca", "lat": 2.19, "lon": 102.25, "startYear": 1400, "importance": 4, "chapterIds": ["oceans-connected"] },
+    { "id": "ayutthaya", "name": "Ayutthaya", "lat": 14.35, "lon": 100.58, "startYear": 1351, "endYear": 1780, "importance": 4, "chapterIds": ["oceans-connected"] },
+    { "id": "isfahan", "name": "Isfahan", "lat": 32.65, "lon": 51.67, "startYear": 900, "importance": 4, "chapterIds": ["oceans-connected"] },
+    { "id": "agra", "name": "Agra", "lat": 27.18, "lon": 78.01, "startYear": 1504, "importance": 4, "chapterIds": ["oceans-connected", "empires-of-extraction"] },
+    { "id": "lisbon", "name": "Lisbon", "lat": 38.72, "lon": -9.14, "startYear": -200, "importance": 4, "chapterIds": ["oceans-connected"] },
+    { "id": "seville", "name": "Seville", "lat": 37.39, "lon": -5.98, "startYear": -200, "importance": 4, "chapterIds": ["oceans-connected"] },
+    { "id": "potosi", "name": "Potosí", "lat": -19.59, "lon": -65.75, "startYear": 1545, "importance": 4, "chapterIds": ["oceans-connected", "empires-of-extraction"] },
+    { "id": "mexico-city", "name": "Mexico City", "lat": 19.43, "lon": -99.13, "startYear": 1521, "importance": 5, "chapterIds": ["oceans-connected", "networked-planet"], "modernFrom": 1900 },
+    { "id": "lima", "name": "Lima", "lat": -12.05, "lon": -77.04, "startYear": 1535, "importance": 4, "chapterIds": ["oceans-connected"], "modernFrom": 1950 },
+    { "id": "havana", "name": "Havana", "lat": 23.11, "lon": -82.37, "startYear": 1519, "importance": 4, "chapterIds": ["oceans-connected", "empires-of-extraction"] },
+    { "id": "salvador-bahia", "name": "Salvador", "lat": -12.97, "lon": -38.5, "startYear": 1549, "importance": 4, "chapterIds": ["empires-of-extraction"] },
+    { "id": "manila", "name": "Manila", "lat": 14.6, "lon": 120.98, "startYear": 1571, "importance": 4, "chapterIds": ["oceans-connected"], "modernFrom": 1950 },
+    { "id": "batavia-jakarta", "name": "Jakarta", "lat": -6.21, "lon": 106.85, "startYear": 1527, "importance": 5, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1950 },
+    { "id": "amsterdam", "name": "Amsterdam", "lat": 52.37, "lon": 4.9, "startYear": 1275, "importance": 4, "chapterIds": ["oceans-connected", "empires-of-extraction"] },
+    { "id": "paris", "name": "Paris", "lat": 48.86, "lon": 2.35, "startYear": -50, "importance": 5, "chapterIds": ["machines-industry-mass-society"], "modernFrom": 1800 },
+    { "id": "moscow", "name": "Moscow", "lat": 55.76, "lon": 37.62, "startYear": 1147, "importance": 5, "chapterIds": ["world-wars-revolution-decolonisation"], "modernFrom": 1900 },
+    { "id": "st-petersburg", "name": "St Petersburg", "lat": 59.94, "lon": 30.31, "startYear": 1703, "importance": 4, "chapterIds": ["world-wars-revolution-decolonisation"] },
+    { "id": "vienna", "name": "Vienna", "lat": 48.21, "lon": 16.37, "startYear": 1200, "importance": 4, "chapterIds": ["machines-industry-mass-society"] },
+    { "id": "berlin", "name": "Berlin", "lat": 52.52, "lon": 13.4, "startYear": 1237, "importance": 5, "chapterIds": ["machines-industry-mass-society", "world-wars-revolution-decolonisation"], "modernFrom": 1850 },
+    { "id": "manchester", "name": "Manchester", "lat": 53.48, "lon": -2.24, "startYear": 1700, "importance": 4, "chapterIds": ["machines-industry-mass-society"], "modernFrom": 1780 },
+    { "id": "cape-town", "name": "Cape Town", "lat": -33.92, "lon": 18.42, "startYear": 1652, "importance": 4, "chapterIds": ["empires-of-extraction"], "modernFrom": 1900 },
+    { "id": "kolkata", "name": "Kolkata", "lat": 22.57, "lon": 88.36, "startYear": 1690, "importance": 5, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1850 },
+    { "id": "mumbai", "name": "Mumbai", "lat": 19.08, "lon": 72.88, "startYear": 1670, "importance": 5, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1860 },
+    { "id": "lagos", "name": "Lagos", "lat": 6.52, "lon": 3.38, "startYear": 1700, "importance": 5, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1960 },
+    { "id": "tokyo", "name": "Tokyo", "lat": 35.68, "lon": 139.69, "startYear": 1603, "importance": 5, "chapterIds": ["machines-industry-mass-society", "networked-planet"], "modernFrom": 1870 },
+    { "id": "seoul", "name": "Seoul", "lat": 37.57, "lon": 126.98, "startYear": 1394, "importance": 5, "chapterIds": ["networked-planet"], "modernFrom": 1960 },
+    { "id": "shanghai", "name": "Shanghai", "lat": 31.23, "lon": 121.47, "startYear": 1291, "importance": 5, "chapterIds": ["machines-industry-mass-society", "networked-planet"], "modernFrom": 1860 },
+    { "id": "hong-kong", "name": "Hong Kong", "lat": 22.32, "lon": 114.17, "startYear": 1842, "importance": 4, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1900 },
+    { "id": "chicago", "name": "Chicago", "lat": 41.88, "lon": -87.63, "startYear": 1833, "importance": 4, "chapterIds": ["machines-industry-mass-society"], "modernFrom": 1870 },
+    { "id": "los-angeles", "name": "Los Angeles", "lat": 34.05, "lon": -118.24, "startYear": 1781, "importance": 5, "chapterIds": ["networked-planet"], "modernFrom": 1920 },
+    { "id": "sao-paulo", "name": "São Paulo", "lat": -23.55, "lon": -46.63, "startYear": 1554, "importance": 5, "chapterIds": ["networked-planet"], "modernFrom": 1900 },
+    { "id": "buenos-aires", "name": "Buenos Aires", "lat": -34.6, "lon": -58.38, "startYear": 1580, "importance": 4, "chapterIds": ["machines-industry-mass-society"], "modernFrom": 1880 },
+    { "id": "sydney", "name": "Sydney", "lat": -33.87, "lon": 151.21, "startYear": 1788, "importance": 4, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1900 },
+    { "id": "auckland", "name": "Auckland", "lat": -36.85, "lon": 174.76, "startYear": 1840, "importance": 3, "chapterIds": ["empires-of-extraction"], "modernFrom": 1950 },
+    { "id": "johannesburg", "name": "Johannesburg", "lat": -26.2, "lon": 28.05, "startYear": 1886, "importance": 4, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1900 },
+    { "id": "nairobi", "name": "Nairobi", "lat": -1.29, "lon": 36.82, "startYear": 1899, "importance": 4, "chapterIds": ["world-wars-revolution-decolonisation", "networked-planet"], "modernFrom": 1960 },
+    { "id": "addis-ababa", "name": "Addis Ababa", "lat": 9.03, "lon": 38.74, "startYear": 1886, "importance": 4, "chapterIds": ["world-wars-revolution-decolonisation"], "modernFrom": 1960 },
+    { "id": "accra", "name": "Accra", "lat": 5.6, "lon": -0.19, "startYear": 1600, "importance": 4, "chapterIds": ["world-wars-revolution-decolonisation"], "modernFrom": 1957 },
+    { "id": "kinshasa", "name": "Kinshasa", "lat": -4.32, "lon": 15.31, "startYear": 1881, "importance": 5, "chapterIds": ["empires-of-extraction", "networked-planet"], "modernFrom": 1960 },
+    { "id": "dubai", "name": "Dubai", "lat": 25.2, "lon": 55.27, "startYear": 1833, "importance": 4, "chapterIds": ["networked-planet"], "modernFrom": 1975 },
+    { "id": "dhaka", "name": "Dhaka", "lat": 23.81, "lon": 90.41, "startYear": 1600, "importance": 5, "chapterIds": ["networked-planet"], "modernFrom": 1971 },
+    { "id": "karachi", "name": "Karachi", "lat": 24.86, "lon": 67.0, "startYear": 1729, "importance": 5, "chapterIds": ["networked-planet"], "modernFrom": 1947 },
+    { "id": "shenzhen", "name": "Shenzhen", "lat": 22.54, "lon": 114.06, "startYear": 1979, "importance": 5, "chapterIds": ["networked-planet"], "modernFrom": 1985 },
+    { "id": "rotterdam", "name": "Rotterdam", "lat": 51.92, "lon": 4.48, "startYear": 1340, "importance": 4, "chapterIds": ["networked-planet"], "modernFrom": 1900 },
+    { "id": "sao-tome", "name": "São Tomé", "lat": 0.34, "lon": 6.73, "startYear": 1493, "importance": 2, "chapterIds": ["empires-of-extraction"] },
+    { "id": "port-au-prince", "name": "Port-au-Prince", "lat": 18.54, "lon": -72.34, "startYear": 1749, "importance": 3, "chapterIds": ["empires-of-extraction"] },
+    { "id": "honolulu", "name": "Honolulu", "lat": 21.31, "lon": -157.86, "startYear": 1200, "importance": 3, "chapterIds": ["networked-planet"], "modernFrom": 1900 },
+    { "id": "port-moresby", "name": "Port Moresby", "lat": -9.44, "lon": 147.18, "startYear": 1873, "importance": 2, "chapterIds": ["empires-of-extraction"] },
+    { "id": "suva", "name": "Suva", "lat": -18.14, "lon": 178.44, "startYear": 1849, "importance": 2, "chapterIds": ["empires-of-extraction"] },
+    { "id": "antananarivo", "name": "Antananarivo", "lat": -18.88, "lon": 47.51, "startYear": 1610, "importance": 3, "chapterIds": ["empires-of-extraction"], "modernFrom": 1960 }
+  ]
+}

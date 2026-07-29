@@ -1,0 +1,56 @@
+:root {
+  /* Environment ---------------------------------------------------------- */
+  --void: #05070a;
+  --deep: #08111c;
+  --panel: #111820;
+  --panel-soft: rgba(17, 24, 32, 0.86);
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.18);
+
+  /* Ink ------------------------------------------------------------------ */
+  --ink: #e8eef4;
+  --ink-dim: rgba(232, 238, 244, 0.64);
+  --ink-faint: rgba(232, 238, 244, 0.4);
+  --ink-ghost: rgba(232, 238, 244, 0.22);
+
+  /* Instrument ----------------------------------------------------------- */
+  --brass: #c8a96a;
+  --brass-soft: rgba(200, 169, 106, 0.5);
+  --brass-ghost: rgba(200, 169, 106, 0.18);
+  --cyan: #7fd4e0;
+  --cyan-soft: rgba(127, 212, 224, 0.45);
+  --signal: #d2695e;
+
+  /* Mode accents --------------------------------------------------------- */
+  --mode-civilisations: #c8a96a;
+  --mode-trade: #7fd4e0;
+  --mode-conflict: #d2695e;
+  --mode-ideas: #b9a6d6;
+  --mode-humanity: #e0b98a;
+
+  /* Type ----------------------------------------------------------------- */
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia,
+    ui-serif, serif;
+  --font-ui: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  --tracking-wide: 0.24em;
+  --tracking-mid: 0.14em;
+
+  /* Rhythm --------------------------------------------------------------- */
+  --gutter: 28px;
+  --panel-width: 372px;
+  --radius: 2px;
+
+  /* Motion --------------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --gutter: 16px;
+    --panel-width: 100%;
+  }
+}

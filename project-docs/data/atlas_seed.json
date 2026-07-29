@@ -1,0 +1,2757 @@
+{
+  "meta": {
+    "title": "Atlas of Time",
+    "tagline": "Five thousand years. One living world.",
+    "timelineStart": -3200,
+    "timelineEnd": 2026,
+    "version": "1.0-seed",
+    "disclaimer": "This dataset is a curated visual interpretation. Territorial overlays, routes, dates, and groupings are simplified and should not be treated as a definitive scholarly atlas."
+  },
+  "chapters": [
+    {
+      "id": "birth-of-cities",
+      "order": 1,
+      "title": "The Birth of Cities",
+      "startYear": -3200,
+      "endYear": -2000,
+      "narration": "Along several river systems, dense settlements became cities. Administration, storage, specialised labour, and monumental construction transformed the scale of collective life.",
+      "focusEventIds": [
+        "uruk-urbanisation",
+        "old-kingdom-egypt",
+        "indus-urban-centres"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 32.5,
+          "lon": 44.4,
+          "distance": 2.2,
+          "durationMs": 2600,
+          "holdMs": 1800
+        },
+        {
+          "lat": 29.9,
+          "lon": 31.1,
+          "distance": 2.3,
+          "durationMs": 2200,
+          "holdMs": 1600
+        },
+        {
+          "lat": 27.3,
+          "lon": 68.1,
+          "distance": 2.4,
+          "durationMs": 2400,
+          "holdMs": 1800
+        }
+      ]
+    },
+    {
+      "id": "states-writing-monuments",
+      "order": 2,
+      "title": "States, Writing, and Monumental Power",
+      "startYear": -2600,
+      "endYear": -800,
+      "narration": "Writing, taxation, law, and monumental building expanded the capacity of states to organise labour, remember obligations, and project authority across generations.",
+      "focusEventIds": [
+        "code-of-hammurabi",
+        "shang-bronze-state",
+        "zhou-mandate"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 32.5,
+          "lon": 44.4,
+          "distance": 2.2,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 34.7,
+          "lon": 113.6,
+          "distance": 2.4,
+          "durationMs": 2400,
+          "holdMs": 1800
+        }
+      ]
+    },
+    {
+      "id": "classical-worlds",
+      "order": 3,
+      "title": "The Classical Worlds",
+      "startYear": -600,
+      "endYear": 500,
+      "narration": "Across Eurasia and North Africa, large states built roads, armies, tax systems, and cities. Power was immense, but it was never centred in only one civilisation.",
+      "focusEventIds": [
+        "achaemenid-imperial-system",
+        "mauryan-consolidation",
+        "roman-peak",
+        "han-silk-road"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 32.6,
+          "lon": 51.7,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 25.6,
+          "lon": 85.1,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 41.9,
+          "lon": 12.5,
+          "distance": 2.3,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 34.3,
+          "lon": 108.9,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "philosophies-faiths",
+      "order": 4,
+      "title": "Philosophies and Faiths",
+      "startYear": -600,
+      "endYear": 700,
+      "narration": "Religious and philosophical traditions travelled through teachers, merchants, rulers, migrants, and texts. Their influence often crossed political borders and outlasted empires.",
+      "focusEventIds": [
+        "life-of-buddha",
+        "confucian-traditions",
+        "spread-of-christianity",
+        "rise-of-islam"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 27.5,
+          "lon": 83.3,
+          "distance": 2.5,
+          "durationMs": 2400,
+          "holdMs": 1500
+        },
+        {
+          "lat": 35.0,
+          "lon": 110.0,
+          "distance": 2.5,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 31.8,
+          "lon": 35.2,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 21.4,
+          "lon": 39.8,
+          "distance": 2.3,
+          "durationMs": 2200,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "roads-of-exchange",
+      "order": 5,
+      "title": "Roads of Exchange",
+      "startYear": -200,
+      "endYear": 800,
+      "narration": "Caravans and ships linked distant regions. Goods moved, but so did beliefs, artistic forms, technologies, languages, and disease.",
+      "focusEventIds": [
+        "silk-road-consolidation",
+        "indian-ocean-monsoon",
+        "aksum-red-sea"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 40.0,
+          "lon": 70.0,
+          "distance": 2.7,
+          "durationMs": 2600,
+          "holdMs": 1600
+        },
+        {
+          "lat": 15.0,
+          "lon": 70.0,
+          "distance": 2.8,
+          "durationMs": 2400,
+          "holdMs": 1600
+        },
+        {
+          "lat": 14.1,
+          "lon": 38.7,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "indian-ocean-islamic-golden-age",
+      "order": 6,
+      "title": "The Indian Ocean and Islamic Golden Age",
+      "startYear": 700,
+      "endYear": 1200,
+      "narration": "Commercial and scholarly networks connected Baghdad, East Africa, South Asia, Central Asia, and Southeast Asia. Knowledge circulated through translation, debate, travel, and trade.",
+      "focusEventIds": [
+        "baghdad-house-of-wisdom",
+        "chola-maritime-power",
+        "kilwa-swahili-trade"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 33.3,
+          "lon": 44.4,
+          "distance": 2.3,
+          "durationMs": 2200,
+          "holdMs": 1700
+        },
+        {
+          "lat": 10.8,
+          "lon": 79.1,
+          "distance": 2.5,
+          "durationMs": 2400,
+          "holdMs": 1500
+        },
+        {
+          "lat": -8.9,
+          "lon": 39.5,
+          "distance": 2.5,
+          "durationMs": 2400,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "mongol-century",
+      "order": 7,
+      "title": "The Mongol Century",
+      "startYear": 1200,
+      "endYear": 1400,
+      "narration": "Mongol conquest created vast political connections across Eurasia. Movement accelerated across the same routes that later carried plague with devastating consequences.",
+      "focusEventIds": [
+        "mongol-expansion",
+        "pax-mongolica",
+        "black-death"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 47.0,
+          "lon": 103.0,
+          "distance": 2.6,
+          "durationMs": 2400,
+          "holdMs": 1500
+        },
+        {
+          "lat": 42.0,
+          "lon": 70.0,
+          "distance": 2.8,
+          "durationMs": 2500,
+          "holdMs": 1600
+        },
+        {
+          "lat": 43.0,
+          "lon": 30.0,
+          "distance": 2.7,
+          "durationMs": 2300,
+          "holdMs": 1600
+        }
+      ]
+    },
+    {
+      "id": "oceans-connected",
+      "order": 8,
+      "title": "Oceans Connected",
+      "startYear": 1400,
+      "endYear": 1700,
+      "narration": "Sustained oceanic contact tied the Americas into Afro-Eurasian systems. Conquest, forced labour, disease, crops, animals, and silver transformed societies on every inhabited continent.",
+      "focusEventIds": [
+        "zheng-he-voyages",
+        "columbus-atlantic-crossing",
+        "fall-of-tenochtitlan",
+        "manila-galleon"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 24.5,
+          "lon": 118.1,
+          "distance": 2.5,
+          "durationMs": 2200,
+          "holdMs": 1300
+        },
+        {
+          "lat": 20.0,
+          "lon": -40.0,
+          "distance": 2.9,
+          "durationMs": 2600,
+          "holdMs": 1600
+        },
+        {
+          "lat": 19.4,
+          "lon": -99.1,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1600
+        },
+        {
+          "lat": 14.6,
+          "lon": 120.9,
+          "distance": 2.5,
+          "durationMs": 2200,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "empires-of-extraction",
+      "order": 9,
+      "title": "Empires of Extraction",
+      "startYear": 1600,
+      "endYear": 1914,
+      "narration": "Global trade expanded through plantation labour, slavery, conquest, unequal treaties, and extraction. Wealth accumulated through systems that imposed enormous human costs.",
+      "focusEventIds": [
+        "atlantic-slave-trade-peak",
+        "battle-of-plassey",
+        "scramble-for-africa",
+        "haitian-revolution"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 9.0,
+          "lon": -20.0,
+          "distance": 2.8,
+          "durationMs": 2400,
+          "holdMs": 1600
+        },
+        {
+          "lat": 23.8,
+          "lon": 88.1,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 0.0,
+          "lon": 20.0,
+          "distance": 2.7,
+          "durationMs": 2500,
+          "holdMs": 1700
+        },
+        {
+          "lat": 18.9,
+          "lon": -72.3,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "machines-industry-mass-society",
+      "order": 10,
+      "title": "Machines, Industry, and Mass Society",
+      "startYear": 1750,
+      "endYear": 1914,
+      "narration": "Fossil energy, factories, railways, and industrial cities transformed production and war. Industrialisation also created new labour movements, mass politics, and social conflict.",
+      "focusEventIds": [
+        "industrial-revolution-britain",
+        "railway-expansion",
+        "meiji-restoration",
+        "second-industrial-revolution"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 53.5,
+          "lon": -2.2,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 50.0,
+          "lon": 20.0,
+          "distance": 2.8,
+          "durationMs": 2600,
+          "holdMs": 1500
+        },
+        {
+          "lat": 35.7,
+          "lon": 139.7,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 40.0,
+          "lon": -75.0,
+          "distance": 2.5,
+          "durationMs": 2300,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "world-wars-revolution-decolonisation",
+      "order": 11,
+      "title": "World Wars, Revolution, and Decolonisation",
+      "startYear": 1914,
+      "endYear": 1991,
+      "narration": "Mass warfare, revolution, genocide, independence movements, and Cold War rivalry shattered old empires and created new states. Political freedom expanded, but violence and inequality persisted.",
+      "focusEventIds": [
+        "first-world-war",
+        "russian-revolution",
+        "second-world-war",
+        "indian-independence",
+        "ghana-independence",
+        "berlin-wall-fall"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 50.0,
+          "lon": 10.0,
+          "distance": 2.8,
+          "durationMs": 2300,
+          "holdMs": 1400
+        },
+        {
+          "lat": 55.8,
+          "lon": 37.6,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1400
+        },
+        {
+          "lat": 52.0,
+          "lon": 15.0,
+          "distance": 2.8,
+          "durationMs": 2400,
+          "holdMs": 1600
+        },
+        {
+          "lat": 28.6,
+          "lon": 77.2,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 5.6,
+          "lon": -0.2,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        },
+        {
+          "lat": 52.5,
+          "lon": 13.4,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1500
+        }
+      ]
+    },
+    {
+      "id": "networked-planet",
+      "order": 12,
+      "title": "The Networked Planet",
+      "startYear": 1991,
+      "endYear": 2026,
+      "narration": "Trade, aviation, digital communication, satellites, and megacities connected the planet at extraordinary speed. The same networks also spread financial shocks, misinformation, disease, and climate risk.",
+      "focusEventIds": [
+        "world-wide-web-public",
+        "global-container-trade",
+        "smartphone-era",
+        "global-pandemic-2020",
+        "climate-agreement-paris"
+      ],
+      "cameraBeats": [
+        {
+          "lat": 46.2,
+          "lon": 6.1,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1200
+        },
+        {
+          "lat": 1.3,
+          "lon": 103.8,
+          "distance": 2.5,
+          "durationMs": 2200,
+          "holdMs": 1200
+        },
+        {
+          "lat": 37.3,
+          "lon": -122.0,
+          "distance": 2.4,
+          "durationMs": 2200,
+          "holdMs": 1200
+        },
+        {
+          "lat": 20.0,
+          "lon": 20.0,
+          "distance": 3.1,
+          "durationMs": 2600,
+          "holdMs": 1800
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "mesopotamian-city-states",
+      "name": "Mesopotamian City-States",
+      "startYear": -3500,
+      "endYear": -1800,
+      "region": "Mesopotamia",
+      "palette": [
+        "#B8874A",
+        "#D8B26E"
+      ],
+      "anchorLat": 32.5,
+      "anchorLon": 44.4,
+      "summary": "A network of early cities in Mesopotamia developed intensive agriculture, writing, temples, and competing forms of urban rule.",
+      "modeTags": [
+        "civilisations",
+        "humanity"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": -3000,
+          "countryCodes": [
+            "IRQ"
+          ],
+          "note": "Approximate core area"
+        }
+      ]
+    },
+    {
+      "id": "ancient-egypt",
+      "name": "Ancient Egypt",
+      "startYear": -3100,
+      "endYear": -30,
+      "region": "Nile Valley",
+      "palette": [
+        "#C6A15B",
+        "#E3D0A0"
+      ],
+      "anchorLat": 29.9,
+      "anchorLon": 31.1,
+      "summary": "A long-lived Nile-based state combined agricultural taxation, monumental building, religious institutions, and periods of political fragmentation and reunification.",
+      "modeTags": [
+        "civilisations",
+        "humanity"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": -3000,
+          "countryCodes": [
+            "EGY"
+          ],
+          "note": "Approximate Nile-centred extent"
+        }
+      ]
+    },
+    {
+      "id": "indus-valley",
+      "name": "Indus Valley Civilisation",
+      "startYear": -2600,
+      "endYear": -1900,
+      "region": "South Asia",
+      "palette": [
+        "#B96F45",
+        "#D7A36D"
+      ],
+      "anchorLat": 27.3,
+      "anchorLon": 68.1,
+      "summary": "Large planned cities across the Indus region supported craft production, trade, drainage systems, and a still-undeciphered script.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "humanity"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": -2300,
+          "countryCodes": [
+            "PAK",
+            "IND"
+          ],
+          "note": "Stylised core region"
+        }
+      ]
+    },
+    {
+      "id": "shang-zhou-china",
+      "name": "Shang and Zhou China",
+      "startYear": -1600,
+      "endYear": -256,
+      "region": "East Asia",
+      "palette": [
+        "#7E9B6A",
+        "#B44A3F"
+      ],
+      "anchorLat": 34.7,
+      "anchorLon": 113.6,
+      "summary": "Bronze-age and early imperial formations in northern China developed royal ritual systems, writing, warfare, and enduring ideas of political legitimacy.",
+      "modeTags": [
+        "civilisations",
+        "ideas"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": -1000,
+          "countryCodes": [
+            "CHN"
+          ],
+          "note": "Highly simplified northern core"
+        }
+      ]
+    },
+    {
+      "id": "achaemenid-persia",
+      "name": "Achaemenid Persian Empire",
+      "startYear": -550,
+      "endYear": -330,
+      "region": "West and Central Asia",
+      "palette": [
+        "#6C4F8D",
+        "#D0A35A"
+      ],
+      "anchorLat": 32.6,
+      "anchorLon": 51.7,
+      "summary": "A vast imperial system linked diverse peoples through provincial administration, roads, taxation, diplomacy, and military power.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": -500,
+          "countryCodes": [
+            "IRN",
+            "IRQ",
+            "TUR",
+            "EGY",
+            "SYR",
+            "LBN",
+            "ISR",
+            "JOR",
+            "AFG",
+            "PAK",
+            "ARM",
+            "AZE",
+            "GEO"
+          ],
+          "note": "Approximate maximum influence"
+        }
+      ]
+    },
+    {
+      "id": "hellenistic-world",
+      "name": "Greek and Hellenistic Networks",
+      "startYear": -500,
+      "endYear": -30,
+      "region": "Mediterranean and West Asia",
+      "palette": [
+        "#8E5A63",
+        "#D7C3A4"
+      ],
+      "anchorLat": 37.9,
+      "anchorLon": 23.7,
+      "summary": "Greek city networks and later Hellenistic kingdoms connected the eastern Mediterranean, Egypt, and parts of Asia through war, settlement, trade, and cultural exchange.",
+      "modeTags": [
+        "civilisations",
+        "ideas",
+        "trade"
+      ]
+    },
+    {
+      "id": "mauryan-empire",
+      "name": "Mauryan Empire",
+      "startYear": -322,
+      "endYear": -185,
+      "region": "South Asia",
+      "palette": [
+        "#C07A3D",
+        "#E1B866"
+      ],
+      "anchorLat": 25.6,
+      "anchorLon": 85.1,
+      "summary": "The Mauryan state united much of South Asia through taxation, officials, roads, military power, and an influential tradition of imperial edicts.",
+      "modeTags": [
+        "civilisations",
+        "ideas",
+        "conflict"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": -250,
+          "countryCodes": [
+            "IND",
+            "PAK",
+            "BGD",
+            "NPL",
+            "AFG"
+          ],
+          "note": "Approximate maximum extent"
+        }
+      ]
+    },
+    {
+      "id": "roman-world",
+      "name": "Roman Republic and Empire",
+      "startYear": -509,
+      "endYear": 476,
+      "region": "Mediterranean",
+      "palette": [
+        "#8A3035",
+        "#C9A35B"
+      ],
+      "anchorLat": 41.9,
+      "anchorLon": 12.5,
+      "summary": "Roman institutions, armies, roads, cities, slavery, and law reshaped the Mediterranean world and parts of Europe, North Africa, and West Asia.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict",
+        "humanity"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": 117,
+          "countryCodes": [
+            "ITA",
+            "ESP",
+            "PRT",
+            "FRA",
+            "GBR",
+            "BEL",
+            "NLD",
+            "CHE",
+            "AUT",
+            "SVN",
+            "HRV",
+            "BIH",
+            "SRB",
+            "MNE",
+            "ALB",
+            "MKD",
+            "GRC",
+            "BGR",
+            "ROU",
+            "TUR",
+            "SYR",
+            "LBN",
+            "ISR",
+            "JOR",
+            "EGY",
+            "LBY",
+            "TUN",
+            "DZA",
+            "MAR"
+          ],
+          "note": "Approximate maximum extent"
+        }
+      ]
+    },
+    {
+      "id": "han-china",
+      "name": "Han China",
+      "startYear": -206,
+      "endYear": 220,
+      "region": "East Asia",
+      "palette": [
+        "#A33D34",
+        "#CDA25D"
+      ],
+      "anchorLat": 34.3,
+      "anchorLon": 108.9,
+      "summary": "The Han state consolidated imperial institutions, expanded frontiers, supported long-distance exchange, and shaped later political traditions in China.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "ideas"
+      ],
+      "countryCodeMasks": [
+        {
+          "year": 100,
+          "countryCodes": [
+            "CHN",
+            "MNG",
+            "VNM",
+            "PRK",
+            "KOR"
+          ],
+          "note": "Approximate influence and frontier zone"
+        }
+      ]
+    },
+    {
+      "id": "gupta-south-asia",
+      "name": "Gupta-era South Asia",
+      "startYear": 320,
+      "endYear": 550,
+      "region": "South Asia",
+      "palette": [
+        "#B96E3A",
+        "#D9B56F"
+      ],
+      "anchorLat": 25.4,
+      "anchorLon": 82.9,
+      "summary": "Gupta-era courts and regional networks supported influential developments in mathematics, astronomy, literature, art, and religious life.",
+      "modeTags": [
+        "civilisations",
+        "ideas"
+      ]
+    },
+    {
+      "id": "byzantine-empire",
+      "name": "Byzantine Empire",
+      "startYear": 330,
+      "endYear": 1453,
+      "region": "Eastern Mediterranean",
+      "palette": [
+        "#6A477E",
+        "#D2B06C"
+      ],
+      "anchorLat": 41.0,
+      "anchorLon": 28.9,
+      "summary": "The eastern Roman state preserved imperial institutions around Constantinople while mediating trade, diplomacy, religion, and warfare across several regions.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict"
+      ]
+    },
+    {
+      "id": "islamic-caliphates",
+      "name": "Islamic Caliphates and Scholarly Networks",
+      "startYear": 632,
+      "endYear": 1258,
+      "region": "Afro-Eurasia",
+      "palette": [
+        "#147D78",
+        "#C3A85D"
+      ],
+      "anchorLat": 33.3,
+      "anchorLon": 44.4,
+      "summary": "Successive caliphates and connected cities supported extensive trade, scholarship, administration, translation, and religious change across a vast region.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "ideas"
+      ]
+    },
+    {
+      "id": "chola-networks",
+      "name": "Chola Maritime Networks",
+      "startYear": 850,
+      "endYear": 1279,
+      "region": "Indian Ocean",
+      "palette": [
+        "#9E5633",
+        "#D9A75A"
+      ],
+      "anchorLat": 10.8,
+      "anchorLon": 79.1,
+      "summary": "Chola power combined South Indian state formation with temple institutions, agriculture, naval expeditions, and Indian Ocean commerce.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict"
+      ]
+    },
+    {
+      "id": "mali-empire",
+      "name": "Mali Empire",
+      "startYear": 1235,
+      "endYear": 1600,
+      "region": "West Africa",
+      "palette": [
+        "#7E5D2F",
+        "#D2AF58"
+      ],
+      "anchorLat": 14.0,
+      "anchorLon": -4.0,
+      "summary": "Mali drew wealth and influence from agriculture, gold production, trans-Saharan trade, Islamic scholarship, and powerful urban centres such as Timbuktu.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "ideas"
+      ]
+    },
+    {
+      "id": "mongol-empire",
+      "name": "Mongol Empire and Successor Networks",
+      "startYear": 1206,
+      "endYear": 1368,
+      "region": "Eurasia",
+      "palette": [
+        "#D0C2A2",
+        "#A88A4A"
+      ],
+      "anchorLat": 47.0,
+      "anchorLon": 103.0,
+      "summary": "Mongol conquest created the largest contiguous land empire, combining extreme violence with new conditions for travel, diplomacy, and trade across Eurasia.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict"
+      ]
+    },
+    {
+      "id": "ming-china",
+      "name": "Ming China",
+      "startYear": 1368,
+      "endYear": 1644,
+      "region": "East Asia",
+      "palette": [
+        "#8C2E2E",
+        "#C6A264"
+      ],
+      "anchorLat": 39.9,
+      "anchorLon": 116.4,
+      "summary": "The Ming state rebuilt imperial institutions, expanded commercial production, sponsored major maritime voyages, and later limited some overseas activity.",
+      "modeTags": [
+        "civilisations",
+        "trade"
+      ]
+    },
+    {
+      "id": "ottoman-empire",
+      "name": "Ottoman Empire",
+      "startYear": 1299,
+      "endYear": 1922,
+      "region": "Southeast Europe, West Asia, North Africa",
+      "palette": [
+        "#7E3037",
+        "#C6A65A"
+      ],
+      "anchorLat": 41.0,
+      "anchorLon": 28.9,
+      "summary": "The Ottoman state governed diverse populations across strategic trade routes through military institutions, taxation, law, and negotiated local authority.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict"
+      ]
+    },
+    {
+      "id": "safavid-iran",
+      "name": "Safavid Iran",
+      "startYear": 1501,
+      "endYear": 1736,
+      "region": "Iran and neighbouring regions",
+      "palette": [
+        "#2E7775",
+        "#B98A4D"
+      ],
+      "anchorLat": 32.6,
+      "anchorLon": 51.7,
+      "summary": "The Safavid state consolidated power in Iran, promoted Twelver Shiism, and competed with neighbouring empires across trade and frontier zones.",
+      "modeTags": [
+        "civilisations",
+        "ideas",
+        "conflict"
+      ]
+    },
+    {
+      "id": "mughal-empire",
+      "name": "Mughal Empire",
+      "startYear": 1526,
+      "endYear": 1857,
+      "region": "South Asia",
+      "palette": [
+        "#385B4A",
+        "#D0A55F"
+      ],
+      "anchorLat": 28.6,
+      "anchorLon": 77.2,
+      "summary": "The Mughal state combined military conquest, agrarian taxation, court culture, regional negotiation, and extensive commercial production across much of South Asia.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "humanity"
+      ]
+    },
+    {
+      "id": "iberian-maritime-empires",
+      "name": "Spanish and Portuguese Maritime Empires",
+      "startYear": 1415,
+      "endYear": 1825,
+      "region": "Atlantic and Indian Oceans",
+      "palette": [
+        "#8F6C3C",
+        "#B44A3C"
+      ],
+      "anchorLat": 38.7,
+      "anchorLon": -9.1,
+      "summary": "Iberian oceanic expansion joined conquest, missionary activity, trade, forced labour, extraction, and settlement across several continents.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict"
+      ]
+    },
+    {
+      "id": "atlantic-system",
+      "name": "Atlantic Commercial and Slave-Trading System",
+      "startYear": 1500,
+      "endYear": 1888,
+      "region": "Atlantic World",
+      "palette": [
+        "#5F3A35",
+        "#9D6C50"
+      ],
+      "anchorLat": 10.0,
+      "anchorLon": -30.0,
+      "summary": "An Atlantic economy linked European finance, African slave trading, plantation production, and American extraction through coercive systems of forced migration and labour.",
+      "modeTags": [
+        "trade",
+        "conflict",
+        "humanity"
+      ]
+    },
+    {
+      "id": "british-empire",
+      "name": "British Empire",
+      "startYear": 1600,
+      "endYear": 1997,
+      "region": "Global",
+      "palette": [
+        "#4A5B73",
+        "#9B8057"
+      ],
+      "anchorLat": 51.5,
+      "anchorLon": -0.1,
+      "summary": "British imperial power grew through naval strength, commerce, settlement, conquest, taxation, extraction, and local collaboration across a global network.",
+      "modeTags": [
+        "civilisations",
+        "trade",
+        "conflict"
+      ]
+    },
+    {
+      "id": "industrialising-powers",
+      "name": "Industrialising Powers",
+      "startYear": 1750,
+      "endYear": 1945,
+      "region": "Global",
+      "palette": [
+        "#646D73",
+        "#D1A15A"
+      ],
+      "anchorLat": 53.5,
+      "anchorLon": -2.2,
+      "summary": "Industrialising states used fossil energy, machinery, factories, railways, and modern finance to transform production, cities, labour, empire, and war.",
+      "modeTags": [
+        "humanity",
+        "trade",
+        "conflict"
+      ]
+    },
+    {
+      "id": "decolonisation-movements",
+      "name": "Anti-Colonial and Decolonisation Movements",
+      "startYear": 1775,
+      "endYear": 1994,
+      "region": "Global",
+      "palette": [
+        "#5E7D52",
+        "#D1B261"
+      ],
+      "anchorLat": 20.0,
+      "anchorLon": 20.0,
+      "summary": "Movements across the Americas, Asia, Africa, and the Middle East challenged colonial rule and created new states under widely varying conditions.",
+      "modeTags": [
+        "ideas",
+        "conflict",
+        "humanity"
+      ]
+    },
+    {
+      "id": "contemporary-global-networks",
+      "name": "Contemporary Global Network System",
+      "startYear": 1991,
+      "endYear": 2026,
+      "region": "Global",
+      "palette": [
+        "#77B7C5",
+        "#F0E8CF"
+      ],
+      "anchorLat": 0.0,
+      "anchorLon": 0.0,
+      "summary": "Digital communication, container trade, aviation, finance, satellites, and megacities form dense global networks marked by unequal access and shared vulnerability.",
+      "modeTags": [
+        "trade",
+        "ideas",
+        "humanity"
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": "uruk",
+      "name": "Uruk",
+      "lat": 31.3,
+      "lon": 45.6,
+      "startYear": -4000,
+      "endYear": 500,
+      "importance": 5,
+      "chapterIds": [
+        "birth-of-cities",
+        "states-writing-monuments"
+      ]
+    },
+    {
+      "id": "memphis",
+      "name": "Memphis",
+      "lat": 29.85,
+      "lon": 31.25,
+      "startYear": -3000,
+      "endYear": 700,
+      "importance": 4,
+      "chapterIds": [
+        "birth-of-cities",
+        "states-writing-monuments"
+      ]
+    },
+    {
+      "id": "mohenjo-daro",
+      "name": "Mohenjo-daro",
+      "lat": 27.32,
+      "lon": 68.14,
+      "startYear": -2600,
+      "endYear": -1700,
+      "importance": 5,
+      "chapterIds": [
+        "birth-of-cities"
+      ]
+    },
+    {
+      "id": "persepolis",
+      "name": "Persepolis",
+      "lat": 29.94,
+      "lon": 52.89,
+      "startYear": -515,
+      "endYear": 330,
+      "importance": 4,
+      "chapterIds": [
+        "classical-worlds"
+      ]
+    },
+    {
+      "id": "athens",
+      "name": "Athens",
+      "lat": 37.98,
+      "lon": 23.73,
+      "startYear": -1000,
+      "importance": 4,
+      "chapterIds": [
+        "classical-worlds",
+        "philosophies-faiths"
+      ]
+    },
+    {
+      "id": "pataliputra",
+      "name": "Pataliputra",
+      "lat": 25.61,
+      "lon": 85.14,
+      "startYear": -500,
+      "endYear": 1200,
+      "importance": 5,
+      "chapterIds": [
+        "classical-worlds",
+        "philosophies-faiths"
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "lat": 41.9,
+      "lon": 12.5,
+      "startYear": -700,
+      "importance": 5,
+      "chapterIds": [
+        "classical-worlds",
+        "philosophies-faiths"
+      ]
+    },
+    {
+      "id": "changan",
+      "name": "Chang'an",
+      "lat": 34.27,
+      "lon": 108.95,
+      "startYear": -200,
+      "endYear": 1000,
+      "importance": 5,
+      "chapterIds": [
+        "classical-worlds",
+        "roads-of-exchange"
+      ]
+    },
+    {
+      "id": "constantinople",
+      "name": "Constantinople",
+      "lat": 41.01,
+      "lon": 28.97,
+      "startYear": 330,
+      "importance": 5,
+      "chapterIds": [
+        "classical-worlds",
+        "roads-of-exchange",
+        "oceans-connected"
+      ]
+    },
+    {
+      "id": "baghdad",
+      "name": "Baghdad",
+      "lat": 33.31,
+      "lon": 44.36,
+      "startYear": 762,
+      "importance": 5,
+      "chapterIds": [
+        "indian-ocean-islamic-golden-age"
+      ]
+    },
+    {
+      "id": "kilwa",
+      "name": "Kilwa Kisiwani",
+      "lat": -8.96,
+      "lon": 39.52,
+      "startYear": 900,
+      "endYear": 1700,
+      "importance": 4,
+      "chapterIds": [
+        "indian-ocean-islamic-golden-age"
+      ]
+    },
+    {
+      "id": "tanjavur",
+      "name": "Thanjavur",
+      "lat": 10.79,
+      "lon": 79.14,
+      "startYear": 850,
+      "importance": 4,
+      "chapterIds": [
+        "indian-ocean-islamic-golden-age"
+      ]
+    },
+    {
+      "id": "timbuktu",
+      "name": "Timbuktu",
+      "lat": 16.77,
+      "lon": -3.01,
+      "startYear": 1100,
+      "importance": 4,
+      "chapterIds": [
+        "indian-ocean-islamic-golden-age",
+        "mongol-century"
+      ]
+    },
+    {
+      "id": "samarkand",
+      "name": "Samarkand",
+      "lat": 39.65,
+      "lon": 66.96,
+      "startYear": -700,
+      "importance": 5,
+      "chapterIds": [
+        "roads-of-exchange",
+        "mongol-century"
+      ]
+    },
+    {
+      "id": "tenochtitlan",
+      "name": "Tenochtitlan",
+      "lat": 19.43,
+      "lon": -99.13,
+      "startYear": 1325,
+      "endYear": 1521,
+      "importance": 5,
+      "chapterIds": [
+        "oceans-connected"
+      ]
+    },
+    {
+      "id": "beijing",
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4,
+      "startYear": 1000,
+      "importance": 5,
+      "chapterIds": [
+        "mongol-century",
+        "oceans-connected",
+        "networked-planet"
+      ]
+    },
+    {
+      "id": "delhi",
+      "name": "Delhi",
+      "lat": 28.61,
+      "lon": 77.21,
+      "startYear": 1050,
+      "importance": 5,
+      "chapterIds": [
+        "empires-of-extraction",
+        "machines-industry-mass-society",
+        "world-wars-revolution-decolonisation"
+      ]
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13,
+      "startYear": 50,
+      "importance": 5,
+      "chapterIds": [
+        "empires-of-extraction",
+        "machines-industry-mass-society",
+        "world-wars-revolution-decolonisation",
+        "networked-planet"
+      ]
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "startYear": 1624,
+      "importance": 5,
+      "chapterIds": [
+        "machines-industry-mass-society",
+        "world-wars-revolution-decolonisation",
+        "networked-planet"
+      ]
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "startYear": 1819,
+      "importance": 5,
+      "chapterIds": [
+        "empires-of-extraction",
+        "networked-planet"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "uruk-urbanisation",
+      "title": "Uruk becomes a major urban centre",
+      "year": -3400,
+      "lat": 31.3,
+      "lon": 45.6,
+      "region": "Mesopotamia",
+      "category": "humanity",
+      "chapterId": "birth-of-cities",
+      "summary": "Uruk grew into one of the earliest known large cities, supported by irrigation, specialised labour, temples, and administration.",
+      "significance": "Its scale illustrates how urban life and institutional power were emerging in Mesopotamia.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "mesopotamian-city-states"
+      ],
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "old-kingdom-egypt",
+      "title": "Old Kingdom Egypt consolidates",
+      "year": -2686,
+      "lat": 29.9,
+      "lon": 31.1,
+      "region": "Nile Valley",
+      "category": "civilisations",
+      "chapterId": "birth-of-cities",
+      "summary": "Central authority in Egypt supported large building projects and a durable system of taxation, religion, and administration.",
+      "significance": "The period demonstrates the organisational capacity of early territorial states.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "ancient-egypt"
+      ],
+      "endYear": -2181
+    },
+    {
+      "id": "indus-urban-centres",
+      "title": "Indus cities flourish",
+      "year": -2500,
+      "lat": 27.3,
+      "lon": 68.1,
+      "region": "Indus region",
+      "category": "humanity",
+      "chapterId": "birth-of-cities",
+      "summary": "Mohenjo-daro, Harappa, and other settlements developed planned streets, drainage, craft production, and long-distance exchange.",
+      "significance": "The Indus world shows that early urbanisation took different institutional forms across regions.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "indus-valley"
+      ],
+      "endYear": -1900
+    },
+    {
+      "id": "code-of-hammurabi",
+      "title": "Hammurabi's law collection",
+      "year": -1754,
+      "lat": 32.5,
+      "lon": 44.4,
+      "region": "Babylonia",
+      "category": "ideas",
+      "chapterId": "states-writing-monuments",
+      "summary": "A royal law collection presented legal judgments and social hierarchy under the authority of the Babylonian king.",
+      "significance": "It reveals how rulers used writing to define justice, obligation, status, and political legitimacy.",
+      "visualCue": "pulse",
+      "relatedEntityIds": [
+        "mesopotamian-city-states"
+      ]
+    },
+    {
+      "id": "shang-bronze-state",
+      "title": "Shang bronze and royal system",
+      "year": -1250,
+      "lat": 34.7,
+      "lon": 113.6,
+      "region": "Northern China",
+      "category": "civilisations",
+      "chapterId": "states-writing-monuments",
+      "summary": "Shang rulers used bronze production, warfare, ritual, and oracle-bone writing to organise elite power.",
+      "significance": "The surviving inscriptions provide early direct evidence of royal administration and belief in China.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "shang-zhou-china"
+      ],
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "zhou-mandate",
+      "title": "Zhou concept of the Mandate of Heaven",
+      "year": -1046,
+      "lat": 34.0,
+      "lon": 108.0,
+      "region": "Northern China",
+      "category": "ideas",
+      "chapterId": "states-writing-monuments",
+      "summary": "Zhou political thought linked legitimate rule to moral order and allowed the claim that failed dynasties could lose authority.",
+      "significance": "The idea became an enduring framework for explaining dynastic change in Chinese history.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "shang-zhou-china"
+      ]
+    },
+    {
+      "id": "achaemenid-imperial-system",
+      "title": "Achaemenid imperial system expands",
+      "year": -500,
+      "lat": 32.6,
+      "lon": 51.7,
+      "region": "West and Central Asia",
+      "category": "civilisations",
+      "chapterId": "classical-worlds",
+      "summary": "The Achaemenid state governed a vast and diverse territory through provinces, roads, tribute, diplomacy, and military force.",
+      "significance": "It became an influential model of large-scale imperial administration across connected regions.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "achaemenid-persia"
+      ],
+      "accuracyLabel": "Approximate territorial extent"
+    },
+    {
+      "id": "classical-greek-networks",
+      "title": "Greek city-state networks",
+      "year": -450,
+      "lat": 37.9,
+      "lon": 23.7,
+      "region": "Aegean and Mediterranean",
+      "category": "ideas",
+      "chapterId": "classical-worlds",
+      "summary": "Independent Greek city-states developed competing political systems, trading networks, artistic traditions, and schools of philosophy.",
+      "significance": "Their influence spread through colonisation, war, education, and later Hellenistic kingdoms.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "hellenistic-world"
+      ]
+    },
+    {
+      "id": "life-of-buddha",
+      "title": "Buddhist teachings emerge",
+      "year": -500,
+      "lat": 27.5,
+      "lon": 83.3,
+      "region": "South Asia",
+      "category": "ideas",
+      "chapterId": "philosophies-faiths",
+      "summary": "Teachings associated with Siddhartha Gautama addressed suffering, ethical conduct, impermanence, and liberation.",
+      "significance": "Buddhism later spread widely through monastic networks, merchants, rulers, pilgrims, and translation.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "mauryan-empire"
+      ],
+      "accuracyLabel": "Traditional dating is approximate"
+    },
+    {
+      "id": "confucian-traditions",
+      "title": "Confucian traditions develop",
+      "year": -500,
+      "lat": 35.6,
+      "lon": 116.9,
+      "region": "Eastern China",
+      "category": "ideas",
+      "chapterId": "philosophies-faiths",
+      "summary": "Teachings associated with Confucius emphasised ethical cultivation, relationships, ritual, learning, and responsible government.",
+      "significance": "Later thinkers and states transformed these ideas into influential intellectual and institutional traditions.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "shang-zhou-china"
+      ]
+    },
+    {
+      "id": "mauryan-consolidation",
+      "title": "Mauryan consolidation of South Asia",
+      "year": -322,
+      "lat": 25.6,
+      "lon": 85.1,
+      "region": "South Asia",
+      "category": "civilisations",
+      "chapterId": "classical-worlds",
+      "summary": "The Mauryan state brought much of South Asia under a large imperial administration centred on taxation, officials, roads, and military power.",
+      "significance": "Its scale and surviving edicts reveal new forms of political integration and imperial communication.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "mauryan-empire"
+      ],
+      "endYear": -185,
+      "accuracyLabel": "Approximate territorial extent"
+    },
+    {
+      "id": "ashokan-edicts",
+      "title": "Ashokan edicts circulate",
+      "year": -260,
+      "lat": 25.6,
+      "lon": 85.1,
+      "region": "South Asia",
+      "category": "ideas",
+      "chapterId": "philosophies-faiths",
+      "summary": "Emperor Ashoka issued inscriptions discussing governance, ethical conduct, religious communities, and the consequences of violence.",
+      "significance": "The edicts are among the earliest extensive political inscriptions from South Asia.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "mauryan-empire"
+      ]
+    },
+    {
+      "id": "han-silk-road",
+      "title": "Han expansion supports Silk Road exchange",
+      "year": -130,
+      "lat": 34.3,
+      "lon": 108.9,
+      "region": "East and Central Asia",
+      "category": "trade",
+      "chapterId": "classical-worlds",
+      "summary": "Han military and diplomatic expansion helped connect Chinese markets with Central Asian exchange routes.",
+      "significance": "These links became part of wider systems moving goods, people, technologies, and ideas across Eurasia.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "han-china"
+      ]
+    },
+    {
+      "id": "roman-peak",
+      "title": "Roman Empire near maximum extent",
+      "year": 117,
+      "lat": 41.9,
+      "lon": 12.5,
+      "region": "Mediterranean world",
+      "category": "civilisations",
+      "chapterId": "classical-worlds",
+      "summary": "Roman rule linked much of the Mediterranean and parts of Europe, North Africa, and West Asia through roads, cities, taxation, law, slavery, and military power.",
+      "significance": "Its institutions and infrastructure shaped later societies even after political fragmentation.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "roman-world"
+      ],
+      "accuracyLabel": "Approximate territorial extent"
+    },
+    {
+      "id": "spread-of-christianity",
+      "title": "Christianity spreads through the Roman world",
+      "year": 300,
+      "lat": 31.8,
+      "lon": 35.2,
+      "region": "Mediterranean and West Asia",
+      "category": "ideas",
+      "chapterId": "philosophies-faiths",
+      "summary": "Christian communities expanded through urban networks, travel, preaching, institutions, and eventually imperial patronage.",
+      "significance": "The religion later became a major force across Europe, Africa, West Asia, and beyond.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "roman-world",
+        "byzantine-empire"
+      ],
+      "endYear": 600
+    },
+    {
+      "id": "silk-road-consolidation",
+      "title": "Silk Road networks intensify",
+      "year": 200,
+      "lat": 40.0,
+      "lon": 70.0,
+      "region": "Eurasia",
+      "category": "trade",
+      "chapterId": "roads-of-exchange",
+      "summary": "Multiple overland routes linked China, Central Asia, South Asia, Iran, and the Mediterranean through shifting chains of merchants and states.",
+      "significance": "The network carried luxury goods as well as religions, artistic forms, technologies, and disease.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "han-china",
+        "roman-world",
+        "achaemenid-persia"
+      ],
+      "endYear": 700,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "indian-ocean-monsoon",
+      "title": "Monsoon-based Indian Ocean trade expands",
+      "year": 300,
+      "lat": 12.0,
+      "lon": 70.0,
+      "region": "Indian Ocean",
+      "category": "trade",
+      "chapterId": "roads-of-exchange",
+      "summary": "Mariners used seasonal monsoon winds to connect East Africa, Arabia, South Asia, and Southeast Asia.",
+      "significance": "The system supported durable commercial and cultural exchange long before European oceanic empires.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "indus-valley",
+        "chola-networks"
+      ],
+      "endYear": 1500,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "aksum-red-sea",
+      "title": "Aksum links Red Sea trade",
+      "year": 350,
+      "lat": 14.1,
+      "lon": 38.7,
+      "region": "Horn of Africa",
+      "category": "trade",
+      "chapterId": "roads-of-exchange",
+      "summary": "The kingdom of Aksum connected the African interior, Red Sea ports, Arabia, and Mediterranean markets.",
+      "significance": "Its position challenges any account of ancient trade that places Africa outside global exchange.",
+      "visualCue": "glow",
+      "relatedEntityIds": [],
+      "endYear": 600
+    },
+    {
+      "id": "rise-of-islam",
+      "title": "Rise and early spread of Islam",
+      "year": 610,
+      "lat": 21.4,
+      "lon": 39.8,
+      "region": "Arabian Peninsula and beyond",
+      "category": "ideas",
+      "chapterId": "philosophies-faiths",
+      "summary": "Islam emerged in western Arabia and spread through preaching, community formation, state-building, trade, and conquest.",
+      "significance": "It reshaped religious, political, legal, and intellectual life across a vast connected region.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "islamic-caliphates"
+      ],
+      "endYear": 750
+    },
+    {
+      "id": "baghdad-house-of-wisdom",
+      "title": "Baghdad becomes a major scholarly centre",
+      "year": 830,
+      "lat": 33.3,
+      "lon": 44.4,
+      "region": "Iraq",
+      "category": "ideas",
+      "chapterId": "indian-ocean-islamic-golden-age",
+      "summary": "Abbasid-era Baghdad supported translation, astronomy, medicine, mathematics, philosophy, and scholarship drawing on many linguistic and intellectual traditions.",
+      "significance": "Its institutions symbolise a broader network of knowledge production across the Islamic world.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "islamic-caliphates"
+      ],
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "chola-maritime-power",
+      "title": "Chola maritime expansion",
+      "year": 1025,
+      "lat": 10.8,
+      "lon": 79.1,
+      "region": "South India and Southeast Asian waters",
+      "category": "conflict",
+      "chapterId": "indian-ocean-islamic-golden-age",
+      "summary": "Chola rulers used naval expeditions alongside temple wealth, agrarian taxation, and commercial networks.",
+      "significance": "The episode demonstrates that Indian Ocean power was shaped by Asian states and merchants long before European dominance.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "chola-networks"
+      ],
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "kilwa-swahili-trade",
+      "title": "Swahili coast commercial cities flourish",
+      "year": 1100,
+      "lat": -8.9,
+      "lon": 39.5,
+      "region": "East African coast",
+      "category": "trade",
+      "chapterId": "indian-ocean-islamic-golden-age",
+      "summary": "Swahili-speaking coastal cities linked African gold, ivory, and regional products with Indian Ocean markets.",
+      "significance": "Their architecture and culture reflect deep African participation in maritime exchange.",
+      "visualCue": "glow",
+      "relatedEntityIds": [],
+      "endYear": 1500
+    },
+    {
+      "id": "mali-timbuktu",
+      "title": "Mali and Timbuktu flourish",
+      "year": 1325,
+      "lat": 16.8,
+      "lon": -3.0,
+      "region": "West Africa",
+      "category": "trade",
+      "chapterId": "indian-ocean-islamic-golden-age",
+      "summary": "Mali's wealth drew on agriculture, gold, taxation, and trans-Saharan commerce, while Timbuktu became an important centre of scholarship.",
+      "significance": "The empire shows the political and intellectual scale of precolonial West African history.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "mali-empire"
+      ]
+    },
+    {
+      "id": "mongol-expansion",
+      "title": "Mongol conquests reshape Eurasia",
+      "year": 1206,
+      "lat": 47.0,
+      "lon": 103.0,
+      "region": "Eurasia",
+      "category": "conflict",
+      "chapterId": "mongol-century",
+      "summary": "Mongol armies built an enormous land empire through highly mobile warfare, siege techniques, alliances, and extreme violence.",
+      "significance": "The conquests destroyed many communities while also creating new conditions for continental movement.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "mongol-empire"
+      ],
+      "endYear": 1279,
+      "accuracyLabel": "Approximate territorial extent"
+    },
+    {
+      "id": "pax-mongolica",
+      "title": "Cross-Eurasian movement under Mongol successor states",
+      "year": 1260,
+      "lat": 42.0,
+      "lon": 70.0,
+      "region": "Eurasia",
+      "category": "trade",
+      "chapterId": "mongol-century",
+      "summary": "Diplomats, merchants, artisans, scholars, and travellers moved through interconnected Mongol-ruled and successor territories.",
+      "significance": "These connections accelerated exchange across Eurasia, though security and control varied greatly.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "mongol-empire"
+      ],
+      "endYear": 1350,
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "black-death",
+      "title": "Black Death spreads across connected routes",
+      "year": 1347,
+      "lat": 43.0,
+      "lon": 30.0,
+      "region": "Afro-Eurasia",
+      "category": "humanity",
+      "chapterId": "mongol-century",
+      "summary": "Plague moved through trade and transport networks, killing a vast share of populations across Europe, West Asia, and North Africa.",
+      "significance": "The pandemic transformed labour, settlement, politics, and social life while revealing the risks of deep interconnection.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "mongol-empire"
+      ],
+      "endYear": 1353
+    },
+    {
+      "id": "zheng-he-voyages",
+      "title": "Zheng He's maritime voyages",
+      "year": 1405,
+      "lat": 24.5,
+      "lon": 118.1,
+      "region": "Indian Ocean",
+      "category": "trade",
+      "chapterId": "oceans-connected",
+      "summary": "Ming-sponsored fleets travelled through Southeast Asia and the Indian Ocean to project prestige, conduct diplomacy, and participate in commerce.",
+      "significance": "The voyages demonstrate the scale of Asian maritime power before European oceanic dominance.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "ming-china"
+      ],
+      "endYear": 1433,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "constantinople-1453",
+      "title": "Ottoman capture of Constantinople",
+      "year": 1453,
+      "lat": 41.0,
+      "lon": 28.9,
+      "region": "Eastern Mediterranean",
+      "category": "conflict",
+      "chapterId": "oceans-connected",
+      "summary": "Ottoman forces captured Constantinople, ending the Byzantine Empire and consolidating a major imperial centre.",
+      "significance": "The event reshaped regional power but did not suddenly end older trade systems or create European exploration by itself.",
+      "visualCue": "fracture",
+      "relatedEntityIds": [
+        "byzantine-empire",
+        "ottoman-empire"
+      ]
+    },
+    {
+      "id": "columbus-atlantic-crossing",
+      "title": "Columbus reaches the Caribbean",
+      "year": 1492,
+      "lat": 20.0,
+      "lon": -74.0,
+      "region": "Atlantic and Caribbean",
+      "category": "trade",
+      "chapterId": "oceans-connected",
+      "summary": "A Spanish-sponsored voyage reached the Caribbean, initiating sustained European conquest and colonisation in the Americas.",
+      "significance": "The resulting Columbian Exchange transformed populations, ecologies, labour systems, and global power with catastrophic effects for Indigenous peoples.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "iberian-maritime-empires"
+      ],
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "fall-of-tenochtitlan",
+      "title": "Fall of Tenochtitlan",
+      "year": 1521,
+      "lat": 19.4,
+      "lon": -99.1,
+      "region": "Central Mexico",
+      "category": "conflict",
+      "chapterId": "oceans-connected",
+      "summary": "Spanish forces and numerous Indigenous allies defeated the Mexica capital after siege, warfare, and epidemic disease.",
+      "significance": "The conquest opened a major phase of colonial rule while Indigenous resistance and adaptation continued.",
+      "visualCue": "fracture",
+      "relatedEntityIds": [
+        "iberian-maritime-empires"
+      ]
+    },
+    {
+      "id": "manila-galleon",
+      "title": "Manila galleon system connects oceans",
+      "year": 1571,
+      "lat": 14.6,
+      "lon": 120.9,
+      "region": "Pacific and Atlantic",
+      "category": "trade",
+      "chapterId": "oceans-connected",
+      "summary": "Silver, silk, porcelain, and other goods moved between the Americas and Asia through Manila and Acapulco.",
+      "significance": "The route linked American extraction to Asian markets within the first durable global commercial system.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "iberian-maritime-empires"
+      ],
+      "endYear": 1815,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "atlantic-slave-trade-peak",
+      "title": "Atlantic slave trade reaches peak intensity",
+      "year": 1780,
+      "lat": 9.0,
+      "lon": -20.0,
+      "region": "Atlantic World",
+      "category": "humanity",
+      "chapterId": "empires-of-extraction",
+      "summary": "European and American traders forcibly transported millions of Africans across the Atlantic into plantation and mining economies.",
+      "significance": "The system generated wealth through racialised violence, family separation, forced labour, and long-lasting political and social inequality.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "atlantic-system"
+      ],
+      "endYear": 1808,
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "haitian-revolution",
+      "title": "Haitian Revolution",
+      "year": 1791,
+      "lat": 18.9,
+      "lon": -72.3,
+      "region": "Saint-Domingue/Haiti",
+      "category": "conflict",
+      "chapterId": "empires-of-extraction",
+      "summary": "Enslaved people and free people of colour overthrew colonial slavery and defeated major European forces.",
+      "significance": "The revolution created the first independent Black republic and challenged the global order of slavery and empire.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "decolonisation-movements"
+      ],
+      "endYear": 1804
+    },
+    {
+      "id": "battle-of-plassey",
+      "title": "East India Company victory at Plassey",
+      "year": 1757,
+      "lat": 23.8,
+      "lon": 88.1,
+      "region": "Bengal",
+      "category": "conflict",
+      "chapterId": "empires-of-extraction",
+      "summary": "The East India Company's victory, aided by political alliances and betrayal, expanded its influence over Bengal.",
+      "significance": "Company rule turned commercial power into territorial taxation and became a foundation of British imperial expansion in South Asia.",
+      "visualCue": "fracture",
+      "relatedEntityIds": [
+        "british-empire",
+        "mughal-empire"
+      ]
+    },
+    {
+      "id": "industrial-revolution-britain",
+      "title": "Industrialisation accelerates in Britain",
+      "year": 1780,
+      "lat": 53.5,
+      "lon": -2.2,
+      "region": "Britain",
+      "category": "humanity",
+      "chapterId": "machines-industry-mass-society",
+      "summary": "Coal, steam power, mechanised production, finance, and imperial markets transformed manufacturing and urban growth.",
+      "significance": "Industrialisation increased productive capacity while producing harsh labour conditions, pollution, and new forms of inequality.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "industrialising-powers",
+        "british-empire"
+      ],
+      "endYear": 1850
+    },
+    {
+      "id": "railway-expansion",
+      "title": "Railway networks spread",
+      "year": 1850,
+      "lat": 50.0,
+      "lon": 20.0,
+      "region": "Global",
+      "category": "humanity",
+      "chapterId": "machines-industry-mass-society",
+      "summary": "Railways compressed travel time, moved bulk goods, expanded state reach, and reorganised cities and landscapes.",
+      "significance": "They supported both economic integration and imperial control, depending on where and how they were built.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "industrialising-powers"
+      ],
+      "endYear": 1914,
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "meiji-restoration",
+      "title": "Meiji Restoration",
+      "year": 1868,
+      "lat": 35.7,
+      "lon": 139.7,
+      "region": "Japan",
+      "category": "civilisations",
+      "chapterId": "machines-industry-mass-society",
+      "summary": "Political transformation in Japan accelerated centralisation, industrialisation, military reform, and institutional change.",
+      "significance": "Japan became a major imperial power, demonstrating that industrial modernity took multiple political forms.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "industrialising-powers"
+      ]
+    },
+    {
+      "id": "scramble-for-africa",
+      "title": "European partition of Africa",
+      "year": 1884,
+      "lat": 0.0,
+      "lon": 20.0,
+      "region": "Africa",
+      "category": "conflict",
+      "chapterId": "empires-of-extraction",
+      "summary": "European powers formalised and expanded colonial claims across most of Africa through conquest, treaties, and coercion.",
+      "significance": "The partition disregarded many existing political systems and reshaped economies, borders, and institutions with enduring consequences.",
+      "visualCue": "fracture",
+      "relatedEntityIds": [
+        "british-empire"
+      ],
+      "endYear": 1914,
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "second-industrial-revolution",
+      "title": "Second Industrial Revolution",
+      "year": 1890,
+      "lat": 40.0,
+      "lon": -75.0,
+      "region": "Europe, North America, and Japan",
+      "category": "humanity",
+      "chapterId": "machines-industry-mass-society",
+      "summary": "Electricity, chemicals, steel, petroleum, telecommunication, and mass production expanded industrial capacity.",
+      "significance": "These systems transformed consumption, cities, corporate power, labour organisation, and military technology.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "industrialising-powers"
+      ],
+      "endYear": 1914
+    },
+    {
+      "id": "first-world-war",
+      "title": "First World War",
+      "year": 1914,
+      "lat": 50.0,
+      "lon": 10.0,
+      "region": "Global",
+      "category": "conflict",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "Industrialised warfare mobilised empires and societies on an unprecedented scale across several continents.",
+      "significance": "The war killed millions, destabilised empires, intensified nationalism, and produced political crises that shaped the twentieth century.",
+      "visualCue": "fracture",
+      "relatedEntityIds": [
+        "industrialising-powers",
+        "british-empire",
+        "ottoman-empire"
+      ],
+      "endYear": 1918
+    },
+    {
+      "id": "russian-revolution",
+      "title": "Russian Revolution",
+      "year": 1917,
+      "lat": 55.8,
+      "lon": 37.6,
+      "region": "Russia",
+      "category": "ideas",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "Revolution overthrew the imperial regime and eventually brought the Bolsheviks to power amid war and social breakdown.",
+      "significance": "The resulting Soviet state became a global political model and rival, reshaping labour, anti-colonial, and ideological movements.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "decolonisation-movements"
+      ]
+    },
+    {
+      "id": "second-world-war",
+      "title": "Second World War",
+      "year": 1939,
+      "lat": 52.0,
+      "lon": 15.0,
+      "region": "Global",
+      "category": "conflict",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "A global war involved mass mobilisation, strategic bombing, occupation, genocide, and unprecedented civilian destruction.",
+      "significance": "It weakened European empires, transformed international institutions, and established the United States and Soviet Union as rival superpowers.",
+      "visualCue": "fracture",
+      "relatedEntityIds": [
+        "industrialising-powers",
+        "british-empire"
+      ],
+      "endYear": 1945
+    },
+    {
+      "id": "holocaust",
+      "title": "The Holocaust",
+      "year": 1941,
+      "lat": 52.5,
+      "lon": 13.4,
+      "region": "Europe",
+      "category": "conflict",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "Nazi Germany and its collaborators systematically murdered six million Jews and persecuted and killed millions of other victims.",
+      "significance": "The genocide remains central to understanding racial ideology, state violence, occupation, complicity, and the dangers of dehumanisation.",
+      "visualCue": "fracture",
+      "relatedEntityIds": [],
+      "endYear": 1945
+    },
+    {
+      "id": "indian-independence",
+      "title": "Independence and Partition in South Asia",
+      "year": 1947,
+      "lat": 28.6,
+      "lon": 77.2,
+      "region": "South Asia",
+      "category": "conflict",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "British colonial rule ended as India and Pakistan became independent amid Partition, mass displacement, and communal violence.",
+      "significance": "The event combined anti-colonial achievement with one of the largest forced migrations of the twentieth century.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "british-empire",
+        "decolonisation-movements"
+      ]
+    },
+    {
+      "id": "ghana-independence",
+      "title": "Ghana becomes independent",
+      "year": 1957,
+      "lat": 5.6,
+      "lon": -0.2,
+      "region": "West Africa",
+      "category": "ideas",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "Ghana became the first sub-Saharan African colony to gain independence from European rule in the post-war wave.",
+      "significance": "Its independence encouraged anti-colonial movements and Pan-African political imagination across the continent.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "decolonisation-movements"
+      ]
+    },
+    {
+      "id": "bandung-conference",
+      "title": "Bandung Conference",
+      "year": 1955,
+      "lat": -6.9,
+      "lon": 107.6,
+      "region": "Indonesia",
+      "category": "ideas",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "Asian and African states met to discuss cooperation, sovereignty, colonialism, and Cold War pressures.",
+      "significance": "Bandung helped articulate political possibilities outside formal alignment with either superpower bloc.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "decolonisation-movements"
+      ]
+    },
+    {
+      "id": "berlin-wall-fall",
+      "title": "Fall of the Berlin Wall",
+      "year": 1989,
+      "lat": 52.5,
+      "lon": 13.4,
+      "region": "Germany",
+      "category": "conflict",
+      "chapterId": "world-wars-revolution-decolonisation",
+      "summary": "Mass protest and political change opened the Berlin Wall and accelerated the collapse of communist governments in Eastern Europe.",
+      "significance": "The event became a symbol of the Cold War's end, though global ideological and geopolitical conflict did not disappear.",
+      "visualCue": "fracture",
+      "relatedEntityIds": []
+    },
+    {
+      "id": "world-wide-web-public",
+      "title": "World Wide Web opens to wider public use",
+      "year": 1991,
+      "lat": 46.2,
+      "lon": 6.1,
+      "region": "Global",
+      "category": "ideas",
+      "chapterId": "networked-planet",
+      "summary": "The web made internet publishing and linked information far easier to access and distribute.",
+      "significance": "It transformed communication, commerce, culture, politics, and knowledge while creating new forms of concentration, surveillance, and misinformation.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "contemporary-global-networks"
+      ]
+    },
+    {
+      "id": "global-container-trade",
+      "title": "Container trade forms dense global supply chains",
+      "year": 1995,
+      "lat": 1.3,
+      "lon": 103.8,
+      "region": "Global ports",
+      "category": "trade",
+      "chapterId": "networked-planet",
+      "summary": "Standardised containers and large ports supported increasingly integrated global production and distribution networks.",
+      "significance": "The system lowered transport costs while making economies deeply dependent on distant infrastructure and labour.",
+      "visualCue": "route",
+      "relatedEntityIds": [
+        "contemporary-global-networks"
+      ],
+      "endYear": 2026,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "smartphone-era",
+      "title": "Smartphone era accelerates",
+      "year": 2007,
+      "lat": 37.3,
+      "lon": -122.0,
+      "region": "Global",
+      "category": "ideas",
+      "chapterId": "networked-planet",
+      "summary": "Internet-connected smartphones placed communication, media, navigation, work, and commerce into billions of pockets.",
+      "significance": "They reshaped attention, politics, labour, privacy, and everyday social life at extraordinary speed.",
+      "visualCue": "glow",
+      "relatedEntityIds": [
+        "contemporary-global-networks"
+      ],
+      "endYear": 2026
+    },
+    {
+      "id": "climate-agreement-paris",
+      "title": "Paris climate agreement",
+      "year": 2015,
+      "lat": 48.9,
+      "lon": 2.3,
+      "region": "Global",
+      "category": "ideas",
+      "chapterId": "networked-planet",
+      "summary": "Governments adopted a framework for limiting global warming through national commitments and periodic review.",
+      "significance": "The agreement reflects recognition that climate risk is planetary, while implementation remains politically and economically unequal.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "contemporary-global-networks"
+      ]
+    },
+    {
+      "id": "global-pandemic-2020",
+      "title": "COVID-19 becomes a global pandemic",
+      "year": 2020,
+      "lat": 20.0,
+      "lon": 20.0,
+      "region": "Global",
+      "category": "humanity",
+      "chapterId": "networked-planet",
+      "summary": "A novel coronavirus spread through dense global travel and social networks, causing mass illness, death, disruption, and unequal economic effects.",
+      "significance": "The pandemic revealed both the power of scientific cooperation and the fragility of health, labour, information, and supply systems.",
+      "visualCue": "wave",
+      "relatedEntityIds": [
+        "contemporary-global-networks"
+      ],
+      "endYear": 2023,
+      "accuracyLabel": "Curated historical overview"
+    }
+  ],
+  "routes": [
+    {
+      "id": "silk-roads",
+      "name": "Silk Roads",
+      "startYear": -130,
+      "endYear": 1450,
+      "category": "trade",
+      "points": [
+        {
+          "lat": 34.3,
+          "lon": 108.9
+        },
+        {
+          "lat": 40.0,
+          "lon": 75.0
+        },
+        {
+          "lat": 39.7,
+          "lon": 66.9
+        },
+        {
+          "lat": 35.7,
+          "lon": 51.4
+        },
+        {
+          "lat": 41.0,
+          "lon": 28.9
+        },
+        {
+          "lat": 41.9,
+          "lon": 12.5
+        }
+      ],
+      "summary": "A shifting network of overland exchange routes across Eurasia rather than one continuous road.",
+      "intensity": 0.85,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "indian-ocean-monsoon",
+      "name": "Indian Ocean Monsoon Network",
+      "startYear": -300,
+      "endYear": 1800,
+      "category": "trade",
+      "points": [
+        {
+          "lat": -8.9,
+          "lon": 39.5
+        },
+        {
+          "lat": 12.0,
+          "lon": 45.0
+        },
+        {
+          "lat": 18.9,
+          "lon": 72.8
+        },
+        {
+          "lat": 10.8,
+          "lon": 79.1
+        },
+        {
+          "lat": 1.3,
+          "lon": 103.8
+        },
+        {
+          "lat": 14.6,
+          "lon": 120.9
+        }
+      ],
+      "summary": "Seasonal wind systems linked East Africa, Arabia, South Asia, and Southeast Asia.",
+      "intensity": 0.9,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "trans-saharan",
+      "name": "Trans-Saharan Trade",
+      "startYear": 700,
+      "endYear": 1600,
+      "category": "trade",
+      "points": [
+        {
+          "lat": 16.8,
+          "lon": -3.0
+        },
+        {
+          "lat": 24.0,
+          "lon": 5.0
+        },
+        {
+          "lat": 31.6,
+          "lon": -7.9
+        },
+        {
+          "lat": 36.8,
+          "lon": 10.2
+        }
+      ],
+      "summary": "Caravan routes carried gold, salt, textiles, books, and enslaved people across the Sahara.",
+      "intensity": 0.7,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "mongol-eurasian-corridor",
+      "name": "Mongol Eurasian Corridor",
+      "startYear": 1220,
+      "endYear": 1360,
+      "category": "trade",
+      "points": [
+        {
+          "lat": 47.0,
+          "lon": 103.0
+        },
+        {
+          "lat": 43.2,
+          "lon": 76.9
+        },
+        {
+          "lat": 39.7,
+          "lon": 66.9
+        },
+        {
+          "lat": 41.0,
+          "lon": 28.9
+        },
+        {
+          "lat": 50.0,
+          "lon": 20.0
+        }
+      ],
+      "summary": "Political connections under Mongol and successor states increased long-distance movement across Eurasia.",
+      "intensity": 0.8,
+      "accuracyLabel": "Curated historical overview"
+    },
+    {
+      "id": "zheng-he-routes",
+      "name": "Zheng He Voyages",
+      "startYear": 1405,
+      "endYear": 1433,
+      "category": "trade",
+      "points": [
+        {
+          "lat": 24.5,
+          "lon": 118.1
+        },
+        {
+          "lat": 14.6,
+          "lon": 120.9
+        },
+        {
+          "lat": 1.3,
+          "lon": 103.8
+        },
+        {
+          "lat": 6.9,
+          "lon": 79.9
+        },
+        {
+          "lat": 12.0,
+          "lon": 45.0
+        },
+        {
+          "lat": -4.0,
+          "lon": 39.6
+        }
+      ],
+      "summary": "Ming fleets travelled through Southeast Asia and the Indian Ocean for diplomacy, prestige, and commerce.",
+      "intensity": 0.8,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "columbian-exchange",
+      "name": "Columbian Exchange",
+      "startYear": 1492,
+      "endYear": 1700,
+      "category": "migration",
+      "points": [
+        {
+          "lat": 38.7,
+          "lon": -9.1
+        },
+        {
+          "lat": 20.0,
+          "lon": -74.0
+        },
+        {
+          "lat": 19.4,
+          "lon": -99.1
+        },
+        {
+          "lat": -12.0,
+          "lon": -77.0
+        }
+      ],
+      "summary": "Plants, animals, people, pathogens, and commodities moved between the Americas and Afro-Eurasia.",
+      "intensity": 0.95,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "atlantic-slave-trade",
+      "name": "Atlantic Slave Trade",
+      "startYear": 1500,
+      "endYear": 1867,
+      "category": "migration",
+      "points": [
+        {
+          "lat": 10.0,
+          "lon": 0.0
+        },
+        {
+          "lat": 8.0,
+          "lon": -15.0
+        },
+        {
+          "lat": 15.0,
+          "lon": -45.0
+        },
+        {
+          "lat": 18.0,
+          "lon": -75.0
+        },
+        {
+          "lat": -12.0,
+          "lon": -45.0
+        }
+      ],
+      "summary": "Millions of Africans were forcibly transported to plantation and mining economies across the Atlantic.",
+      "intensity": 1.0,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "manila-galleon-route",
+      "name": "Manila Galleon",
+      "startYear": 1571,
+      "endYear": 1815,
+      "category": "trade",
+      "points": [
+        {
+          "lat": 14.6,
+          "lon": 120.9
+        },
+        {
+          "lat": 20.0,
+          "lon": 170.0
+        },
+        {
+          "lat": 16.8,
+          "lon": -99.9
+        }
+      ],
+      "summary": "Pacific shipping linked Asian goods with American silver and Atlantic markets.",
+      "intensity": 0.75,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "steamship-telegraph-network",
+      "name": "Steamship and Telegraph Network",
+      "startYear": 1850,
+      "endYear": 1914,
+      "category": "technology",
+      "points": [
+        {
+          "lat": 51.5,
+          "lon": -0.1
+        },
+        {
+          "lat": 40.7,
+          "lon": -74.0
+        },
+        {
+          "lat": 18.9,
+          "lon": 72.8
+        },
+        {
+          "lat": 1.3,
+          "lon": 103.8
+        },
+        {
+          "lat": 22.3,
+          "lon": 114.2
+        }
+      ],
+      "summary": "Steam transport and undersea cables compressed communication and travel time across imperial networks.",
+      "intensity": 0.9,
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "global-railways",
+      "name": "Global Railway Expansion",
+      "startYear": 1830,
+      "endYear": 1914,
+      "category": "technology",
+      "points": [
+        {
+          "lat": 53.5,
+          "lon": -2.2
+        },
+        {
+          "lat": 50.0,
+          "lon": 20.0
+        },
+        {
+          "lat": 40.0,
+          "lon": -95.0
+        },
+        {
+          "lat": 28.6,
+          "lon": 77.2
+        },
+        {
+          "lat": 35.7,
+          "lon": 139.7
+        }
+      ],
+      "summary": "Railways transformed state reach, migration, resource extraction, warfare, and urban growth.",
+      "intensity": 0.85,
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "world-war-one-fronts",
+      "name": "First World War Fronts",
+      "startYear": 1914,
+      "endYear": 1918,
+      "category": "conflict",
+      "points": [
+        {
+          "lat": 50.0,
+          "lon": 2.0
+        },
+        {
+          "lat": 47.0,
+          "lon": 15.0
+        },
+        {
+          "lat": 41.0,
+          "lon": 28.9
+        },
+        {
+          "lat": 31.8,
+          "lon": 35.2
+        }
+      ],
+      "summary": "Major fronts connected industrial warfare across Europe, West Asia, Africa, and imperial territories.",
+      "intensity": 1.0,
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "world-war-two-fronts",
+      "name": "Second World War Fronts",
+      "startYear": 1939,
+      "endYear": 1945,
+      "category": "conflict",
+      "points": [
+        {
+          "lat": 52.0,
+          "lon": 15.0
+        },
+        {
+          "lat": 55.8,
+          "lon": 37.6
+        },
+        {
+          "lat": 35.7,
+          "lon": 139.7
+        },
+        {
+          "lat": 1.3,
+          "lon": 103.8
+        },
+        {
+          "lat": 30.0,
+          "lon": 20.0
+        }
+      ],
+      "summary": "Major theatres of industrialised warfare spanned Europe, Asia, North Africa, and the oceans.",
+      "intensity": 1.0,
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "postwar-decolonisation",
+      "name": "Post-war Decolonisation",
+      "startYear": 1945,
+      "endYear": 1994,
+      "category": "ideas",
+      "points": [
+        {
+          "lat": 28.6,
+          "lon": 77.2
+        },
+        {
+          "lat": 5.6,
+          "lon": -0.2
+        },
+        {
+          "lat": -6.2,
+          "lon": 106.8
+        },
+        {
+          "lat": 36.7,
+          "lon": 3.1
+        },
+        {
+          "lat": -30.6,
+          "lon": 22.9
+        }
+      ],
+      "summary": "Independence movements spread through political organisation, armed struggle, diplomacy, and mass mobilisation.",
+      "intensity": 0.85,
+      "accuracyLabel": "Selected example, not exhaustive"
+    },
+    {
+      "id": "global-container-shipping",
+      "name": "Global Container Shipping",
+      "startYear": 1970,
+      "endYear": 2026,
+      "category": "trade",
+      "points": [
+        {
+          "lat": 1.3,
+          "lon": 103.8
+        },
+        {
+          "lat": 31.2,
+          "lon": 121.5
+        },
+        {
+          "lat": 33.7,
+          "lon": -118.2
+        },
+        {
+          "lat": 51.9,
+          "lon": 4.5
+        },
+        {
+          "lat": 25.3,
+          "lon": 55.3
+        }
+      ],
+      "summary": "Container ports connect manufacturing, consumption, energy, and logistics across the world economy.",
+      "intensity": 1.0,
+      "accuracyLabel": "Stylised route reconstruction"
+    },
+    {
+      "id": "global-aviation",
+      "name": "Global Aviation Network",
+      "startYear": 1970,
+      "endYear": 2026,
+      "category": "technology",
+      "points": [
+        {
+          "lat": 51.5,
+          "lon": -0.1
+        },
+        {
+          "lat": 40.7,
+          "lon": -74.0
+        },
+        {
+          "lat": 25.2,
+          "lon": 55.3
+        },
+        {
+          "lat": 1.3,
+          "lon": 103.8
+        },
+        {
+          "lat": 35.7,
+          "lon": 139.7
+        },
+        {
+          "lat": -33.9,
+          "lon": 151.2
+        }
+      ],
+      "summary": "Commercial aviation supports mass mobility, tourism, migration, business, and rapid disease transmission.",
+      "intensity": 0.95,
+      "accuracyLabel": "Selected example, not exhaustive"
+    }
+  ],
+  "snapshots": [
+    {
+      "year": -3000,
+      "label": "Early Urban Worlds",
+      "description": "Sparse but significant urban centres emerge around major river systems."
+    },
+    {
+      "year": -500,
+      "label": "Multipolar Classical Foundations",
+      "description": "Large states and philosophical traditions develop across several regions."
+    },
+    {
+      "year": 200,
+      "label": "Classical Imperial Networks",
+      "description": "Roman, Han, South Asian, African, and West Asian systems connect extensive regions."
+    },
+    {
+      "year": 1000,
+      "label": "Afro-Eurasian Commercial Worlds",
+      "description": "Indian Ocean, Islamic, African, Asian, and European networks intensify."
+    },
+    {
+      "year": 1500,
+      "label": "Oceanic Connection",
+      "description": "Sustained Atlantic and Pacific integration transforms global exchange."
+    },
+    {
+      "year": 1800,
+      "label": "Empire and Industrial Transition",
+      "description": "Colonial extraction and early industrialisation reshape power and labour."
+    },
+    {
+      "year": 1945,
+      "label": "War and Imperial Breakdown",
+      "description": "World war, genocide, and weakened empires redefine political order."
+    },
+    {
+      "year": 2026,
+      "label": "The Networked Planet",
+      "description": "Cities, trade, aviation, digital systems, and climate risks connect the globe."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+.dial {
+  --dial-fade: 1;
+  position: absolute;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.dial__rail,
+.dial__eras,
+.dial__ticks,
+.dial__labels,
+.dial__anchors {
+  opacity: var(--dial-fade);
+  transition: opacity 120ms linear;
+}
+
+.dial[data-variant='ring'] {
+  left: 50%;
+  top: 50%;
+  width: min(78vh, 86vw);
+  height: min(78vh, 86vw);
+  transform: translate(-50%, -50%);
+}
+
+.dial[data-variant='scrubber'] {
+  left: 0;
+  right: 0;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 138px);
+  width: 100%;
+  height: 34vw;
+  max-height: 160px;
+}
+
+.dial__svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.dial__rail {
+  fill: none;
+  stroke-width: 1;
+}
+
+.dial__eras path {
+  fill: none;
+  stroke-width: 2.5;
+  opacity: 0.34;
+  stroke-linecap: butt;
+}
+
+.dial__tick {
+  stroke: rgba(232, 238, 244, 0.22);
+  stroke-width: 1;
+}
+
+.dial__tick--major {
+  stroke: rgba(232, 238, 244, 0.46);
+  stroke-width: 1.4;
+}
+
+.dial__anchors circle {
+  fill: var(--brass);
+  opacity: 0.62;
+}
+
+.dial__labels text {
+  fill: rgba(232, 238, 244, 0.42);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+.dial__handle {
+  fill: var(--brass);
+  stroke: var(--brass);
+  stroke-width: 1.4;
+}
+
+.dial__handle line {
+  stroke: var(--brass);
+  stroke-width: 1.2;
+}
+
+.dial__handle circle {
+  fill: #fff6e2;
+  stroke: none;
+}
+
+.dial__ghost {
+  opacity: 0;
+  transition: opacity 200ms linear;
+}
+
+.dial__ghost line {
+  stroke: var(--brass-soft);
+  stroke-width: 1;
+}
+
+.dial__hit {
+  fill: none;
+  stroke: transparent;
+  stroke-linecap: round;
+  pointer-events: stroke;
+  cursor: grab;
+  touch-action: none;
+}
+
+.dial__hit:active {
+  cursor: grabbing;
+}
+
+.dial__grip {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  margin-top: -17px;
+  border-radius: 50%;
+  pointer-events: auto;
+  cursor: grab;
+}
+
+.dial__grip:focus-visible {
+  outline: 1px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.dial__anchor-label {
+  position: absolute;
+  transform: translate(-50%, -190%);
+  padding: 3px 9px;
+  font-family: var(--font-ui);
+  font-size: 10px;
+  letter-spacing: var(--tracking-mid);
+  text-transform: uppercase;
+  color: var(--brass);
+  background: rgba(5, 7, 10, 0.72);
+  border: 1px solid var(--brass-ghost);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 260ms var(--ease-out);
+  pointer-events: none;
+}
+
+.dial[data-variant='scrubber'] .dial__anchor-label {
+  transform: translate(-50%, -150%);
+}
+
+/* The scrubber packs a 1000-unit viewBox into a few hundred pixels, so its
+   strokes and type need to be authored much larger to survive the scale. */
+.dial[data-variant='scrubber'] .dial__labels text {
+  font-size: 20px;
+}
+
+.dial[data-variant='scrubber'] .dial__tick {
+  stroke-width: 2;
+}
+
+.dial[data-variant='scrubber'] .dial__tick--major {
+  stroke-width: 3;
+}
+
+@media (max-width: 560px) {
+  .dial[data-variant='scrubber'] .dial__labels text {
+    font-size: 32px;
+  }
+
+  .dial[data-variant='scrubber'] .dial__tick {
+    stroke-width: 3;
+  }
+
+  .dial[data-variant='scrubber'] .dial__tick--major {
+    stroke-width: 4.5;
+  }
+}
+
+.dial[data-variant='scrubber'] .dial__rail,
+.dial[data-variant='scrubber'] .dial__eras path {
+  stroke-width: 3;
+}
+
+.dial[data-variant='scrubber'] .dial__handle line,
+.dial[data-variant='scrubber'] .dial__ghost line {
+  stroke-width: 3;
+}
+
+.dial[data-variant='scrubber'] .dial__anchors circle {
+  r: 6;
+}
+
+.dial[data-variant='scrubber'] .dial__anchor-label {
+  font-size: 9px;
+}
